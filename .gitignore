@@ -19,3 +19,9 @@ __pycache__/
 *.log
 *.env
 codex.env
+_backup*/
+docs/
+audios/
+videos/
+output/
+tmp/

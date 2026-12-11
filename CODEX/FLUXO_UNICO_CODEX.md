@@ -24,7 +24,9 @@
 
 ## 3. Regras Obrigatórias de Qualidade (Erro = Retrabalho até Aprovação)
 1. **Áudios:** baixar os áudios recentes direto pelos **TikToks dos celulares (`cel1`/`cel2`)** usando as contas de `contas_audios_virais.md` (para Dark) ou gerar narrações **Adam** no CapCut (para pré-monetização). **Sempre cortar** os últimos segundos após a última palavra falada (`Whisper`) para remover vinhetas do TikTok.
-2. **Trilha sonora no CapCut:** toda narração gerada pelo Codex no CapCut deve incluir música de fundo da biblioteca em **volume 12–18%** (nunca enviar voz seca sem trilha).
+2. **Trilha sonora e roteiro polêmico no CapCut:** **nós** escrevemos os roteiros em alto nível seguindo `PASSAGEM_DA_FAIXA\22_DIRETRIZES_AUDIO_PROPRIO.md` (assunto polêmico, linha editorial clara pró-direita ou pró-esquerda conforme a conta, gancho forte, exaltar o time, jogar pra galera e **pedir para clicar na setinha ao lado**) e mandamos ao Codex para gerar voz **Adam** + música de fundo da biblioteca em **volume 12–18%**. Roteiro genérico é proibido.
+3. **Design único por conta (zero pegada digital):** além do `janela_contas.json`, `documentario.py` (`DOC`) e `linha_tempo.py` (`LT`) devem variar **paleta, estilo de borda, cabeçalho, fonte/cor de legenda e layout por conta** para nenhum canal parecer igual ao outro.
+4. **Antes de postar:** sempre bater tema, legenda genérica única e 3 hashtags diferenciadas com o usuário antes de publicar.
 3. **Pool inédito e temático:** proibido reciclar o mesmo pool entre vídeos; baixar material novo com os **personagens reais** citados na narração.
 4. **Zero looping / zero estático:** máximo 1–2 takes de `6s` por vídeo-fonte; movimento contínuo (zoom/pan) em todas as fotos e cards; animações completas até 55–65% da cena e preenchendo a tela toda.
 5. **Post-its / cards:** apenas nos cantos inferiores extremos (`y >= 1180`, `w=320`), **nunca** sobre o rosto.

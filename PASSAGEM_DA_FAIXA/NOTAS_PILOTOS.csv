@@ -1,0 +1,26 @@
+modelo;piloto;nota;motivo;ajuste
+ATUAL_banco_livre;real119;aprovado;mais fotos (bom); faltou b-roll no inicio e variacao de takes do Alckmin (mesmo take repetido em momentos distintos) -> ajuste: b-roll nos primeiros 16 s + 1 take/foto por mencao da mesma pessoa
+FNF_ritmo_rapido;real118;reprovado;so fotos; fala de avioes e navios de guerra e nao aparece nenhum b-roll; take inicial se sobrepoe ao de cima;ajuste: sync de b-roll por palavra-chave (aviao, navio) + corrigir sobreposicao topo/base no slot 0
+REGRA;;;so reajustar videos rejeitados; aprovado nao se refaz (usuario 10/11);
+BANIMENTO;figurinhas;;usuario 10/11: figurinhas/adesivos banidos em todos os videos;montar_sync so com ADESIVOS_OK=1
+FNF_ritmo_rapido_v3;real118;10;melhor video ja feito: sincronia altissima, edicao excelente, fotos muito boas; usuario promoveu o ALBA;melhorar depois (opcional): mais takes em VIDEO do Lula alem das fotos + mais b-rolls que casem certinho com o texto
+MAPAS_v1;real184;7?;bom mas sem dinamismo: bombardeio mostrou passarinho; intro estatica (zoom lento); Putin entra por baixo com atraso e some rapido;ajuste: cortes full-screen para b-roll (aviao/cidade/multidao) e personagem; zoom entrando na cidade; cartoes mais longos; intro com movimento
+MAPAS_v3;real184;?;aguardando nota;split na abertura, mais b-roll, elementos citados
+MAPAS_v3;real184;aprovado;animacao melhorou; defeito: clipe de 2 s repetido em loop (feio);ajuste futuro: encadear clipes diferentes (implementado em montar_mapas.py)
+DILMA;real101;aprovado;usuario 11/11: aprovado (video da Dilma do PDA);movido p/ aprovados, nao postar sem ordem
+REFEITO;real189,198,199;aguardando nota;refeitos 11/11 no modelo novo (ritmo rapido) c/ b-roll curado; sync30 92/88/93
+APROVADO;real189,198,199;aprovado;usuario 11/11;movidos p/ aprovados
+MAPAS_v4;real87;aguardando nota;11/11 ORION: hook cutout aprovado pelo usuario; mapa com 5 estilos de animacao (ondas/rota/linhas/bandeira/conexao), sem zoom repetido, sem take repetido (origem)
+MAPAS_v4_real87_reajustado;11/11;APROVADO pelo usuario (ZEFIRO); ressalva: flashes de mapa <1 s (subliminares) ao longo da timeline = ruim mas toleravel
+MAPAS_v5;real127,138,76,42;aguardando nota;11/11 ZEFIRO: 4 prototipos modelo mapas (variantes de animacao, anti-flash <1s)
+BANCO_PDA;real123,129,132,133,140,142,146,152,68,70,155,148;aguardando decisao;11/11 ZEFIRO: 12 do banco (modelo antigo, sync 100/100 exceto 155,148) enviados ao PDA p/ completar 28; usuario decide refinar todos ou aprovar todos
+APROVADO;real123,129,132,133,140,142,146,152,68,70,155,148;aprovado;usuario 11/11 (BANCO_v3, modelo antigo); copiados p/ aprovados
+APROVADO;real42,76,127,138;aprovado;usuario 11/11 (mapas v5); copiados p/ aprovados; real87 reajustado tambem
+APROVADO;real38;aprovado;usuario 11/11 noite (mapas v7b guerra, takes claros); movido do PDA p/ aprovados
+APROVADO;real35;aprovado;usuario 11/11 noite (mapas anim v8 ANIMD=4); ajustes: animacoes/mapas mais longos e mais numerosos, mais variacao, trocar takes pessimos
+APROVADO;real170,real150;aprovado;usuario 11/11 noite: v17 (real170) = MODELO MAPAS de referencia ("um dos melhores"); v18 (real150) aprovado com as mesmas ressalvas; movidos PDA->aprovados
+APROVADO;real80,real200;aprovado;usuario 11/11 noite: v19 e v20 (mapas c/ complemento equilibrado, camera variada); ressalvas: cutout pequeno em um deles; nome de politico/personalidade = video do personagem em TELA CHEIA; video de cima/baixo nunca tampa o outro; movidos PDA->aprovados
+APROVADO;real200;aprovado;usuario 11/11 noite: v22 (real200, Lula, hook corrigido) "melhorou muito a qualidade"; movido PDA->aprovados_maquina
+APROVADO;real80;aprovado;usuario 11/11 noite: v24 (real80, Xi, hook ok); movido PDA->aprovados_maquina
+APROVADO;real126,real57,real114;aprovado;usuario 12/11: v29,v32,v34 (+v31/v33 = repetidos do real114 -> _lixo); PDA -> aprovados_maquina
+NOTA;real378;8-8,5;usuario 17/11: Codex fez o PADRAO seguindo o script; muito bom. Erros: cutout pequeno/transparente, algumas fotos repetidas, split sobreposto por poucos segundos, poucos takes repetidos. Conclusao do usuario: so seguir melhorando o SCRIPT

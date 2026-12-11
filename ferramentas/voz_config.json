@@ -1,0 +1,18 @@
+{
+  "voice_id": "pNInz6obpgDQGcFmaJgB",
+  "model_id": "eleven_multilingual_v2",
+  "stability": 0.35,
+  "similarity_boost": 0.75,
+  "formato": "mp3_44100_128",
+  "tentativas_limite": 3,
+  "espera_limite_s": 20,
+  "speed": 1.1,
+  "style": 0.4,
+  "velocidades": {
+    "onwK4e9ZLuTAKqWW03F9": 1.17,
+    "nPczCjzI2devNBz1zQrb": 1.13,
+    "TxGEqnHWrfWFTfGW9XjX": 1.15,
+    "JBFqnCBsd6RMkjVDRZzb": 1.1,
+    "pqHfZKP75CvOlQylNhV4": 1.2
+  }
+}

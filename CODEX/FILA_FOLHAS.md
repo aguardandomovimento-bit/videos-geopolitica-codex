@@ -1,0 +1,15 @@
+# FILA_FOLHAS (o Codex anota; o Frente manda a folha+resumo ao usuario). realN | pessoa | duracao | folha | resumo
+
+real382 | trump | 62.70 s | extrair/_trabalho/folha_real382.jpg | Montador: PRETO E BRANCO 12.0-13.8s -> 182499593.jpg; CARD DE NOTICIA (print branco de jornal) 12.0-13.8s -> 182499593.jpg; CARD DE NOTICIA (print branco de jornal) 51.0-53.0s -> cidades_80724.mp4. Contenção: sem flags. Revisão visual: Lula aparece sem ser citado, retratos semelhantes em 46/56 s e split com enquadramento irregular em 6 s.
+
+real372 | moro | 62.47 s | extrair/_trabalho/folha_real372.jpg | Montador: MESMA FONTE 2x: 16s, 37s (moro). Contenção: sem flags. Revisão visual: martelo muito parecido em 18/42 s e foto sobre parte de uma animação em 50 s.
+
+real376 | moraes | 62.87 s | extrair/_trabalho/folha_real376.jpg | Montador: TELA ESCURA 59.0-61.0s (animacao/sem fonte no log); MESMA FONTE 2x: 0s, 31s (moraes_6ppN3wRg); MESMA CENA REPETIDA (8 pares): moraes_6ppN3wRg_0082.mp4=moraes_LkA-dwmpUNE_0227.mp4, moraes_6ppN3wRg_0082.mp4=moraes_.... Contenção: DISTRIBUICAO (poucas fotos (0; alvo 5)); NICHO (POLITICA). Eduardo tinha quatro takes conferidos. Cutout sobre o split em 22 s e cronologia do recurso a revisar.
+
+real386 | michele | 62.31 s | extrair/_trabalho/folha_real386.jpg | Montador: CARD DE NOTICIA (print branco de jornal) 35.2-37.2s -> 75530291.jpg; SPLIT 5.8s cima e baixo da MESMA FONTE (michele_up-ig-michellebolsonaro-DenLVDGBNtj_0040.mp4); MESMA FONTE 2x: 0s, 25s (michele_up-ig-michellebolsonaro-Dex3RFkO); MESMA FONTE 4x: 2s, 8s, 41s, 51s (michele_Ineb213E); mais 4 na folha. Contenção: DISTRIBUICAO (poucas fotos (3; alvo 5)); NICHO (POLITICA). Sem take de Damares. Fotos e cenas repetidas no split e na linha do tempo.
+
+real364 | dilma | 62.31 s | extrair/_trabalho/folha_real364.jpg | Montador: TELA ESCURA 13.8-15.8s (animacao/sem fonte no log); MESMA FONTE 2x: 0s, 33s (dilma_up-jfmargarida-20251014-reel-37432); MESMA FONTE 2x: 2s, 37s (dilma_AfvhenGk); MESMA FONTE 6x: 6s, 16s, 18s, 31s, 37s, 51s (dilma); mais 5 na folha. Contenção: NICHO (POLITICA). A folha mostra cenas muito parecidas em 16/18/38/52 s e um recorte P&B. A candidatura mencionada é especulativa.
+
+real373 | jorge_mateus | 62.77 s | extrair/_trabalho/folha_real373.jpg | Montador: TELA ESCURA 13.8-15.8s (animacao/sem fonte no log); TELA ESCURA 23.8-25.5s (animacao/sem fonte no log); MESMA FONTE 9x: 0s, 16s, 20s, 26s, 29s, 37s, 43s, 53s, 61s (jorge_mateus_-R-mVQ4jHXE); MESMA FONTE 2x: 2s, 47s (jorge_mateus); mais 1 na folha. Contenção: NICHO (PERSONALIDADE). Foto do split reaparece no cutout. Alguns músicos citados ficaram sem imagem própria. Alegações sobre outros shows pedem checagem.
+
+real374 | nikolas | 63.33 s | extrair/_trabalho/folha_real374.jpg | Montador: CARD DE NOTICIA (print branco de jornal) 18.0-19.8s -> documento_293084_05.mp4. Contenção: FONTE REPETIDA (3 fontes; veja o log da Contenção); NICHO (POLITICA). Gancho abre com imagem de outro homem. Cenas de dinheiro semelhantes. Corte de uma frase no áudio, sem CTA.

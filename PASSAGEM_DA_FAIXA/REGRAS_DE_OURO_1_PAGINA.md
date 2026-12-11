@@ -1,0 +1,7 @@
+# REGRAS DE OURO (1 pagina) - enxugado 18/11. Antiga (51 itens): docs\_arquivo_18-11\00_PROTOCOLO_FIXO.md
+## O PORTAO (portao_pda.py) SO AVISA (usuario 18/11). Mesmo assim conferir a folha qc_realN.jpg e o checklist. Avisos graves = informar o usuario em 1 linha.
+1. Duracao >= 61 s; voz e takes terminam juntos.  2. Trilha audivel.  3. Audio nunca repetido (REGISTRO_POSTADOS.csv; audio identico a outro = avisar).  4. Take/foto nunca repetidos entre videos do lote.  5. Hook = foto dedo + foto horizontal (0-2 s) e cutout gigante com rosto certo (2-4 s).  6. Nada 'ja usado na janela'.  7. CHECKLIST_PRODUCAO.md M1-M8 marcado olhando a folha.
+## Alertas (conferir a olho): sincronia (pessoa citada = take dela; >= 70% geral, >= 80% nos 30 s iniciais); personagens >= 8 takes; fotos 4-5; ~2 s por take; sem flash (< 1,2 s).
+## Proibido: preto e branco, espelho, flash branco, fade preto/tela escura; numeros/fonte/palavras sensiveis na narracao.
+## Conduta: nada de postar/Drive/celular sem ordem expressa; nunca jogar fora video nao rejeitado; nunca alterar video/script sem ordem; PDA = so videos; respostas curtas; duvida = procurar na maquina.
+- (usuario 20/11) BANCO UNICO = banco_unico\ (hardlinks de banco_novo, banco, clipes_originais, fotos_banco, fotos, animacoes, broll, sfx, musica; indice banco_unico_indice.csv; ferramentas\unifica_banco.py atualiza, rodar de novo quando o banco crescer). Midia nova entra em banco_novo\ e o script espelha. Codex/CapCut importam DESTA pasta.

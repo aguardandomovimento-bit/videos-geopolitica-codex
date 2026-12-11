@@ -1,0 +1,6 @@
+# 01 - TRABALHOS FEITOS (Frente, 24/11 ate 21:55; aposentadoria pedida pelo usuario)
+- POSTADOS HOJE 24/11 (todos constatados, 1 por vez): Nando 10005 (14:19), Luiz Monteiro 400 (17:03) e 9998 (17:25), Ricardo 10007 (17:42), Cassio 420 (18:01), Joao Marcelo 418 (18:20), snia 9992 (18:40), Gustavo 417 (18:57) e 397 (19:10; usuario disse que NAO era pra postar o Gustavo naquele; faltou aviso), Daniel 416 (19:32). Antes: 390, 366, 412, 10009, 10011. Narudo 10016 postado MANUAL pelo usuario.
+- HOOKS Claude Code (.claude/settings.json; base ferramentas/hooklib.py): hook_celular_stop (BREVIDADE: resposta final = 1 linha e ate 170 caracteres; conferencia de tela a cada 30 s com celular ligado; alerta do fiscal), hook_celular_pos, hook_celular_pre (bloqueia ligar 2o celular), hook_prompt.
+- Video novo pronto: extrair/postar/v3_real10023_janela.mp4 (Fagner Zema, 64,0 s, audio Alcolumbre do TikTok, auditoria OK). Montado 20:50, NAO postado.
+- Audios: pasta G:\Meu Drive\Audios recebeu 49 novos; ingeridos (real10024-10072, transcritos). Ao USAR um audio, apagar o arquivo correspondente da pasta Audios.
+- Regras novas registradas: REGRAS_PERMANENTES_DO_USUARIO.md (24/11: lista de bloco, hooks virais, news_global_ + Marcio Gomes, palavra-chave ATIVIDADE), FLUXO_TEXTOS_CODEX_VOZ_24-11.md, CORRECOES_SCRIPT_POSTAGEM.md.

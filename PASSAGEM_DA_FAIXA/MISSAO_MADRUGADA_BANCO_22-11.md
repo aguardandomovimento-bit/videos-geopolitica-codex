@@ -1,0 +1,10 @@
+# MISSAO FIXA: LIMPEZA DO BANCO TODA MADRUGADA (usuario 22/11)
+Ordem do usuario: o banco gera takes FORA DO CONTEXTO da narracao e takes "tocando num espelho aleatorio" (observado no real401, que ele considerou excelente e NAO precisa de ajuste). A culpa e do banco: toda MADRUGADA limpar com DEZENAS de peneiras e filtros e SUBSTITUIR por videos NOVOS e de MELHOR QUALIDADE do Instagram. Fazemos na madrugada (quando o usuario dormir ou mandar).
+## Rotina
+1. LOCAL: `python ferramentas\madrugada_banco.py [pastas]` (conferencia de rosto + peneira: max 3 por fonte, duplicata, borrado, escuro, P&B...). Tudo vai p/ `_lixo\banco_limpeza_<data>` com manifesto; nada e apagado de vez.
+2. FILTROS A ACRESCENTAR (pedido do usuario: "dezenas de peneiras"): espelho/flip e tela-dentro-de-tela (takes que mostram a pessoa refletida/em espelho ou em outra tela), take sem rosto/so ombro, resolucao baixa, letreiro enorme cobrindo, take de OUTRA pessoa (rosto), takes longos de entrevistador, cortes com varios planos, repeticao da mesma fonte, takes escuros/P&B. Cada filtro novo entra no `peneira_banco.py` (ou script proprio) com nota/motivo no manifesto.
+3. INSTAGRAM: por pasta com <20 takes (meta 20+ boa qualidade) fazer 2-3 buscas sem acento no Chrome (ex.: `<nome> stf`, `<nome> julgamento`, `<nome> voto`); ids -> `extrair\_trabalho\baixa_pasta.sh <pasta> <ids>` (baixa 1 take por fonte + rosto + peneira + troca 1x1 com MIN_FICAM). Priorizar as pastas mais usadas nos videos do dia (Lula, Flavio, Motta, Davi, Janones, ministros do STF) e as citadas nos audios.
+4. B-ROLL: conferir `broll\<tema>` (>=3, ideal 12): policia, prisao, urna, dinheiro, idosos, tribunal, congresso, mansao, multidao...; trocar clipes fora do contexto (ex.: espelho, mulher aleatoria) por novos via `alimenta_broll.py`.
+5. Registrar no fim: pastas processadas, takes tirados/entrando, em `PASSAGEM_DA_FAIXA\02_ESTADO_E_PENDENCIAS.md`. Resumo ao usuario em 3 linhas.
+## Observacao
+Contexto do take (fora da narracao): o montar_janela casa take por NOME falado; quando a pessoa nao e citada usa elenco/aliados. Melhorar tambem: mais takes por pessoa = menos repeticao/fora de contexto.

@@ -1,0 +1,9 @@
+# Mapa das pastas (organizado por AURORA, 09/11 noite) — para o proximo Code (ZENITE). Comece por PASSAGEM_DA_FAIXA\04_PROXIMO_CODE.md
+- PASSAGEM_DA_FAIXA\ — protocolo fixo (00), estado (02), fila de melhorias (07), registro de postados (REGISTRO_POSTADOS.csv). _arquivo_aurora\ = historico (so Grep).
+- CLAUDE.md (regras) | .claude\skills\producao-video (padrao de producao, fonte da verdade) | .claude\skills\passar-faixa | CODE_GRAO_MESTRE\ (patentes, metas 12 h).
+- ferramentas\ — scripts (montar_sync.py, lote_v6.py, _lote_sync.py, _melhora4.py, voz_edge.py, gerar_trilhas.py, bloco_prep.py, auditar_limpeza.py). Backups _montar_sync_backup_09-11*.py.
+- BANCO DE VIDEOS PRONTOS (local): extrair\postar\v3_realN.mp4 (~108; inclui os 14 do PDA e os 4 refeitos 161,165,167,169) + refinamento\ (copias antigas) + banco_aprovados_modelo\ (6 aprovados modelo).
+- G:\Meu Drive\PDA — 14 aprovados do bloco 1 (v3_real156,157,158,159,160,162,163,164,166,168,170,171,172,173). G:\Meu Drive\curtinhos — 7 curtinhos (Facebook; NAO mexer). G:\Meu Drive\Áudios (vazio; usuario sobe novos) e Fotos (usuario sobe fotos de dedo).
+- Material: banco_novo\<pessoa>\ (takes), banco_novo\_dedo\ (fotos de dedo/cadeia), banco_novo\_fotos, banco\ (antigo), broll\, musica\ (4 trilhas originais), audios\, textos\, extrair\_audio (transcricoes), extrair\usados_sync.txt (takes usados), extrair\takes_proibidos.txt.
+- docs\ (CLAUDE_COMPLETO_08-11.md; arquivo_antigo\ prompts antigos) | estudos_fluxo_edicao\ (estudo do repo LeiteZ/fluxo-de-edicao) | drive_backup_09-11\ (backup do Drive: modelos, audios) | _lixo\ (tudo que foi removido; reversivel; limpeza_09-11_noite\ = testes e reprovados antigos).
+- ATUALIZACAO: G:\Meu Drive\postar = 14 autorizados do bloco 1 (fila de postagem); G:\Meu Drive\PDA = 4 em avaliacao (161,165,167,169); extrair\postar local = BANCO (109), nao e fila.

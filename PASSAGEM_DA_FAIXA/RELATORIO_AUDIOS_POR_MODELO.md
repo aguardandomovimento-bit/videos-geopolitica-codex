@@ -1,0 +1,119 @@
+# RELATORIO AUDIOS POR MODELO (19/11, nada movido/apagado)
+
+## Contagem por modelo sugerido (heuristica; revisar a olho)
+- PADRAO (personagem+adversario): 49
+- PADRAO (personagem): 21
+- OUTRO/SEM_PESSOA_POLITICA (cartoon/famosos?): 5
+- DESENHO/CARTOON: 1
+- MAPAS/GEO: 1
+- LINHA DO TEMPO: 1
+
+## Audios novos (hash | dur | modelo | pessoas | inicio)
+- 028af2cb | 68.8 s | PADRAO (personagem+adversario) | lula,motta,nikolas | Presidente do PL, Valdemar Costa Neto, barrou a candidatura de Nicolás Ferreira à presidência da Câmara dos Deputados. O Partido L
+- 034ea011 | 64.1 s | PADRAO (personagem) | bolsonaro | O pau cantou. Fuchs derruba a decisão de Flávio Dino caçando a caçação. O ministro Luiz Fuchs chegou, olhou o circo armado e falou
+- 065d36ef | 81.4 s | PADRAO (personagem+adversario) | davi,bolsonaro | Bolsonaro rejeita acordo com o Alcolumbre, e o PL prepara o lançamento de Rogério Marinho para disputar a presidência do Senado. A
+- 08a41cce | 63.7 s | OUTRO/SEM_PESSOA_POLITICA (cartoon/famosos?) |  | Agora, a coisa está pegando para os Estados Unidos. A China está montando nos seus estaleiros um superporta aviões nuclear colossa
+- 08cd89ac | 63.8 s | PADRAO (personagem) | cleitinho | O que acontece agora que Cleitinho acabou de barrar 32 milhões que iriam para Atlético, Cruzeiro e América. A decisão foi tomada p
+- 19c49fc3 | 67.1 s | PADRAO (personagem) | lula | O Banco do Brasil perde 8 bilhões em um dia e vira alvo do escândalo das fazendas fantasmas. Se você achou o Banco Master grande, 
+- 1bf84b2a | 107.9 s | PADRAO (personagem+adversario) | lula,trump,putin | Mas como é que Lula consegue conversar com Xi Jinping, com Putin e com Trump ao mesmo tempo? Como é que um único homem é recebido 
+- 1d536d19 | 60.6 s | PADRAO (personagem+adversario) | bolsonaro,lula,motta | O Nicolas Ferreira pode deixar o PL depois de se recusar a apoiar a reeleição do presidente da Câmara, Hugo Mota. O partido está d
+- 22629b55 | 61.9 s | PADRAO (personagem+adversario) | moraes,bolsonaro | Rogério Marinho foi para cima de Alexandre de Moraes e olha só a palavra que ele usou para chamar a decisão do ministro. Nas últim
+- 2a0ae353 | 64.3 s | PADRAO (personagem+adversario) | bolsonaro,moraes | Alexandre de Moraes acaba de tomar uma nova decisão contra Bolsonaro. E olha só o que aconteceu. Nas últimas horas, o ministro Ale
+- 2d2ed32c | 66.9 s | PADRAO (personagem+adversario) | lula,bolsonaro | Lula ainda nem tomou posse para o novo mandato, mas algumas promessas de campanha já começaram a perder força. Durante a campanha 
+- 32a2abf9 | 63.8 s | OUTRO/SEM_PESSOA_POLITICA (cartoon/famosos?) |  | De onde sai o dinheiro de Naib e Bukele? Quem está financiando o presidente de El Salvador? Essa é a pergunta que todo mundo está 
+- 3b166c32 | 109.7 s | DESENHO/CARTOON | lula,trump,putin | Até Trump, para se encontrar com Xi Jinping, precisa de Lula. Nesta quinta -feira, em Shenzhen, na China, Donald Trump, Xi Jinping
+- 420adb0b | 63.7 s | PADRAO (personagem) | xi | Agora, os Estados Unidos resolveram mostrar quem é que manda. O Pentágono acionou ao mesmo tempo seus bombardeiros nucleares, B -5
+- 453620e9 | 66.2 s | PADRAO (personagem+adversario) | bolsonaro,moraes,davi | Alexandre de Moraes acaba de barrar um pedido de Bolsonaro e olha só quem queria visitar o ex -presidente. Nas últimas horas, o mi
+- 4a270501 | 62.4 s | PADRAO (personagem+adversario) | moraes,bolsonaro,lula | O STF vai decidir se Flávio Bolsonaro recupera o passaporte. A ministra Carmen Lúcia marcou o julgamento do recurso do senador con
+- 4a7c7206 | 65.7 s | PADRAO (personagem+adversario) | lula,trump,putin | Flávio passou vergonha enquanto Lula juntou os três maiores líderes do mundo. Flávio acreditava que Trump o salvaria. Na verdade a
+- 4bb79809 | 78.2 s | PADRAO (personagem+adversario) | trump,putin,xi | Agora, a China resolveu mostrar quem é que manda. Xi Jinping bateu o martelo e vai colocar Donald Trump e Vladimir Putin na mesma 
+- 4bdc1ea4 | 67.2 s | PADRAO (personagem+adversario) | putin,trump,xi | Putin manda alerta grave, poucas horas depois de posar ao lado de Trump e Xi Jinping falando em paz mundial. Foi hoje, 19 de novem
+- 538e1985 | 65.4 s | PADRAO (personagem+adversario) | moraes,bolsonaro | Rogério Marinho foi para cima de Alexandre de Moraes e surpreendeu ao escolher uma palavra para descrever a decisão do ministro. N
+- 55e38710 | 62.8 s | PADRAO (personagem+adversario) | bolsonaro,davi | O morais proibiu o Bolsonaro de receber os aliados dentro de casa. Nesta segunda, o ministro negou o pedido da defesa para que o e
+- 57666e5d | 62.5 s | PADRAO (personagem+adversario) | bolsonaro,moraes | Alexandre de Moraes acaba de tomar uma nova decisão contra Bolsonaro, e olha só o que aconteceu. Nas últimas horas, o ministro Ale
+- 59592217 | 62.7 s | PADRAO (personagem) | bolsonaro | Michelle Bolsonaro acaba de responder as críticas sobre sua viagem e revelou algo importante sobre seu marido. Recentemente, a ex 
+- 5df488eb | 61.1 s | PADRAO (personagem+adversario) | moraes,lula | Alexandre de Moraes se declara impedido após ser sorteado para relatar um caso que envolve a própria esposa no Senado Federal. Um 
+- 5f6e0979 | 60.3 s | PADRAO (personagem+adversario) | bolsonaro,trump | Localização do Flávio Bolsonaro é vazada sem querer e risco contra ele e sua família aumenta. Na quinta, durante uma live no YouTu
+- 5fcc884b | 74.7 s | PADRAO (personagem+adversario) | lula,bolsonaro | Flávio solta a bomba, o meu tesouraço era na corrupção, o do Lula é na saúde e na educação. Lembra do tesouraço? Era a principal p
+- 64660601 | 76.5 s | PADRAO (personagem+adversario) | bolsonaro,nikolas,lula | Tarsízio de Freitas acaba de receber uma notícia importante sobre 2030 e olha só o que aconteceu. Nas últimas horas, uma nova pesq
+- 66ec8f6e | 64.7 s | PADRAO (personagem+adversario) | trump,putin,xi | O Xi Jinping fez pelo Trump o que nunca fez por nenhum outro presidente. Foi pessoalmente ao aeroporto esperar o americano na esca
+- 678f9467 | 61.8 s | PADRAO (personagem+adversario) | bolsonaro,motta,nikolas | Flávio Bolsonaro acaba de bater de frente com a direção do PL e olha só o que vai acontecer no Brasil. Nas últimas horas, o senado
+- 6e02066e | 63.9 s | PADRAO (personagem) | lula | Este homem pode ser o sucessor de Lula em 2030. Guarde esse rosto. O nome dele é André Janones. Ele tem 42 anos, já foi cobrador d
+- 6f9c7f9c | 69.9 s | PADRAO (personagem+adversario) | lula,bolsonaro | Miley acaba de fazer um anúncio surpreendente na Argentina e olha só o que os aliados de Lula estão fazendo. Nas últimas horas, o 
+- 72328346 | 66.1 s | PADRAO (personagem+adversario) | nikolas,lula | Nicolas Ferreira acaba de ir na justiça contra uma decisão do Senado e olha só o que eles queriam fazer. Nas últimas horas, o depu
+- 7509f747 | 68.4 s | PADRAO (personagem+adversario) | moro,lula | Bomba em Brasília! Gilmar Mendes partiu para cima de Sérgio Moro, após o governador eleito do Paraná, comentar a anulação da conde
+- 7b168b24 | 62.1 s | PADRAO (personagem+adversario) | lula,putin,trump | O Brasil acabou de mudar a história do mundo e a mídia não está falando sobre isso. O primeiro ministro do Canadá confirmou que fo
+- 7f32214d | 149.8 s | PADRAO (personagem) | lula | Surge mais uma Viviane Barci no STF, agora é a Valescas Anín com propaganda no site. Surge mais uma Viviane Barci II no pedaço e o
+- 82000d18 | 68.1 s | PADRAO (personagem) | lula | Lula voltou para o Brasil, mas Janja continua na Europa, e o motivo da permanência da primeira dama está chamando a atenção. Nesta
+- 824ffdd6 | 63.5 s | PADRAO (personagem+adversario) | moro,lula | Bomba em Brasília. Gilmar Mendes voltou a atacar Sérgio Moro. Depois que o governador eleito do Paraná afirmou que a condenação de
+- 86712a6a | 62.7 s | PADRAO (personagem+adversario) | lula,moro | Sérgio Moro acaba de rebater a decisão da justiça sobre o triplex de Lula e olha só o que ele fez questão de esclarecer. Nas últim
+- 883aa811 | 65.5 s | PADRAO (personagem) | putin | Zelens que acaba de colocar mais lenha na fogueira, a Ucrânia realizou um ataque contra a Rússia que nem Putin esperava. Há mais d
+- 8a985370 | 62.9 s | PADRAO (personagem) | motta | O Hugo Mota não esperava por essa, um nome foi lançado para tirar ele do comando da Câmara. E o golpe já tem padrinho poderoso. O 
+- 8b7c14ed | 76.6 s | PADRAO (personagem+adversario) | lula,motta,nikolas | Reviravolta no PL! Nicolas Ferreira pode ser lançado à presidência da Câmara para enfrentar Hugo Mota, e a articulação surgiu just
+- 8d6424d5 | 61.1 s | PADRAO (personagem+adversario) | bolsonaro,motta,nikolas | Bomba em Brasília. Nicolas Ferreira pode deixar o PL por causa da disputa pela presidência da Câmara. Enquanto Valdemar Costa Neto
+- 92b8d951 | 74.3 s | PADRAO (personagem) | motta | Valdemar chamou de Loucura, candidatura de Nícolas. A presidência da Câmara contra Hugo Mota, ex -o grande obstáculo. O próprio PL
+- 93e78352 | 83.7 s | OUTRO/SEM_PESSOA_POLITICA (cartoon/famosos?) |  | E se o presidente dos estados unidos ordenasse uma invasão ao Brasil para capturar o presidente brasileiro, o que nosso país teria
+- 95711b12 | 61.5 s | PADRAO (personagem+adversario) | trump,bolsonaro,maduro | Donald Trump parte para cima de Alexandre de Moraes e manda um forte recado ao Ministro. O clima esquentou em Brasília. Após Morae
+- 95b50fac | 87.7 s | PADRAO (personagem+adversario) | bolsonaro,moro | A casa de Flávio Bolsonaro está desmoronando. Um grupo de cidadãos levou um pedido importante ao Supremo Tribunal Federal, pedindo
+- 96f33978 | 59.5 s | PADRAO (personagem+adversario) | motta,lula,nikolas | Por essa do Nicolas Ferreira, o Hugo Mota não esperava. Mota quer a reeleição na Câmara e já soma 15 partidos e federações. Mas Ni
+- 9d76592a | 66.5 s | PADRAO (personagem) | bolsonaro | O PT acaba de pedir ao STF que Flávio Bolsonaro fique sem receber seu salário de senador. Mas o detalhe é que o pedido pode atingi
+- 9f556788 | 64.1 s | PADRAO (personagem+adversario) | lula,trump | Lula tem prestígio. Trump não tem. Lula voltou a ser protagonista no cenário internacional. Depois de participar da COP 31 na Turq
+- a21a4342 | 62.4 s | PADRAO (personagem) | trump | A briga está feia. O presidente dos Estados Unidos, Donald Trump, acaba de receber o aviso final enviado pelo presidente do Irã e 
+- a3081e37 | 78.4 s | PADRAO (personagem+adversario) | lula,davi | Nem com a polêmica, o Senado recuou. Os iPhones já têm dono. Lembra da licitação dos iPhones para os senadores? Teve vídeo do plei
+- aac5196a | 86.7 s | PADRAO (personagem) | xi | A briga agora ficou feia entre os Estados Unidos e a China. A marinha americana mandou o navio de guerra Charleston entrar direto 
+- adbc4c7b | 61.2 s | PADRAO (personagem+adversario) | trump,maduro | Não dá para acreditar, o presidente dos Estados Unidos, Donald Trump, foi desafiado pelas forças militares da Venezuela, que empos
+- b181d075 | 61.9 s | PADRAO (personagem+adversario) | lula,nikolas | Nicolas Ferreira consegue suspender compra de 6 milhões de reais em celulares para o Senado, incluindo 95 iPhones 18 Pro e comemor
+- bcf196eb | 60.7 s | PADRAO (personagem) | bolsonaro | Michelle Bolsonaro pode abandonar o PL e trocar de partido para entrar no republicanos. A possível mudança envolve uma articulação
+- bfe67842 | 68.6 s | PADRAO (personagem+adversario) | bolsonaro,lula | Bolsonaro pode ser solto ainda nesse ano com uma nova decisão. E olha só o que pode acontecer. O ministro Cassio Nunes Marques pas
+- c0def557 | 98.1 s | PADRAO (personagem+adversario) | nikolas,motta | Valdemar Costa Neto chama a candidatura de Nicolas Ferreira de loucura e usa a idade dele como argumento, só que tem um detalhe qu
+- c3866030 | 78.4 s | MAPAS/GEO | xi,trump | Dá pra acreditar no que a China acabou de fazer? Xi Jinping espalhou mais de 100 navios e dois porta -aviões pelo Oceano Pacífico.
+- c4c42597 | 65.2 s | PADRAO (personagem+adversario) | trump,lula,bolsonaro | Isso é muito grave, e quase ninguém está prestando atenção. O jornalista Batti acabou de lançar uma especulação bombástica nos bas
+- c69f78e3 | 62.2 s | PADRAO (personagem) | bolsonaro | Michelle Bolsonaro acaba de rebater as críticas sobre sua viagem e olha só o que ela disse sobre o marido. Recentemente, a ex -pri
+- cc84a737 | 63.1 s | OUTRO/SEM_PESSOA_POLITICA (cartoon/famosos?) |  | Ninguém no Supremo esperava por essa. A defesa de Vorkaro acaba de pedir que André Mendonça volte ao comando do caso Máster. A pet
+- cd9606ec | 69.5 s | PADRAO (personagem) | lula | Lula foi à Espanha para apoiar o primeiro -ministro Pedro Sanchez, mas acabou virando alvo de uma provocação que repercutiu na pol
+- cdff11f9 | 61.3 s | PADRAO (personagem+adversario) | bolsonaro,lula | A eleição brasileira voltou a ganhar repercussão fora do país. Desta vez, um deputado do Parlamento Europeu fez uma declaração dir
+- d45acbc9 | 77.7 s | PADRAO (personagem+adversario) | bolsonaro,lula,motta | Nicolas Ferreira pode assumir um dos cargos mais importantes do Brasil, e olha só o que ele pode fazer. Nas últimas horas, o deput
+- d5d31c65 | 83.6 s | PADRAO (personagem+adversario) | nikolas,motta | Vai dar merda! PL avalia candidatura própria à presidência da Câmara. Luis Felipe e Nicolas Ferreira são os nomes cogitados. O Par
+- d66619b4 | 77.9 s | PADRAO (personagem+adversario) | lula,moraes,moro | O Lula comemorou o fim das seis por um como vitória do trabalhador. Menos de um mês depois, o ministro que ele colocou no STF fez 
+- d91bb96a | 67.7 s | OUTRO/SEM_PESSOA_POLITICA (cartoon/famosos?) |  | Marcel van Haten pede ajuda nas redes porque pode virar réu no STF e diz que a pena pode chegar a quatro anos de prisão. O deputad
+- e269794c | 78.2 s | PADRAO (personagem+adversario) | trump,putin,xi | Agora, a China resolveu mostrar quem é que manda. Xi Jinping bateu o martelo e vai colocar Donald Trump e Vladimir Putin na mesma 
+- e6f27e7a | 64.2 s | PADRAO (personagem) | lula | Siro Gomes acaba de ser surpreendido por uma decisão da justiça no Ceará nas últimas horas. Siro Gomes sofreu uma nova derrota na 
+- e8e69857 | 70.9 s | PADRAO (personagem+adversario) | bolsonaro,lula,moraes | Cássio Nunes Marques acaba de dar um passo que pode mexer com o futuro de Bolsonaro. E olha só o que ele pretende fazer com o pedi
+- ec2a3edd | 63.5 s | PADRAO (personagem+adversario) | bolsonaro,lula | A prisão do Bolsonaro pode cair de 27 anos para pouco mais de 2 e quem vai decidir isso é o Morais. Segundo o R7, o Morais disse a
+- f11e392e | 111.9 s | PADRAO (personagem+adversario) | lula,trump,putin | Lula humilhou Trump na frente de todos e chamou outros países para virem buscar as terras raras do Brasil. Foi neste domingo, nas 
+- f1df0eaf | 60.0 s | PADRAO (personagem+adversario) | moro,lula | Segura essa Gilmar! Sérgio Moro acaba de reagir às acusações de Gilmar Mendes e trouxe uma declaração antiga do próprio ministro p
+- f53bdb55 | 81.5 s | LINHA DO TEMPO | bolsonaro | E se Bolsonaro tivesse ganhado em 2022, auxílio de R $ 600, salário mínimo de R $ 1 .400 e mais dois ministros no Supremo? Era iss
+- f57f6aee | 68.2 s | PADRAO (personagem) | lula | Este homem pode ser o sucessor de Lula em 2030. Guarde esse rosto. O nome dele é André Janones. Ele tem 42 anos, já foi cobrador d
+- f6fd6c31 | 101.9 s | PADRAO (personagem) | lula | Foi só Lula pisar na Ásia e os bilhões começaram a chegar. Os bolsonaristas adoram dizer que Lula viaja demais. Então vamos aos nú
+- fb6edb71 | 61.7 s | PADRAO (personagem+adversario) | bolsonaro,lula,moraes | Pediram ao Supremo a prisão do Flávio Bolsonaro e o bloqueio do salário dele. O pedido chegou nesta semana na mesa do Alexandre de
+- fbe703da | 63.6 s | PADRAO (personagem) | trump | Urgente! Um alerta chocante da inteligência de Israel fez com que a CIA evacuasse a Casa Branca às pressas. Segundo o Mossad, exis
+
+## Sugestao de troca (video padrao descasado da Depuracao -> audio novo padrao da mesma pessoa)
+- real225 (lula, audio atual: Cleitinho acaba de revelar um grande corte de gastos em Mina) -> 028af2cb
+- real253 (lula, audio atual: O vice-presidente Geraldo Alckmin tem um estilo discreto, e ) -> 19c49fc3
+- real269 (davi, audio atual: A relação entre o Senado e o Supremo Tribunal Federal passa ) -> 065d36ef
+- real277 (lula, audio atual: A indústria brasileira precisa de ajuda, e o vice-presidente) -> 1bf84b2a
+- real281 (lula, audio atual: O deputado André Janones ficou conhecido pelo uso intenso da) -> 2d2ed32c
+- real282 (lula, audio atual: A ex-presidente Dilma Rousseff ainda é lembrada em muitas co) -> 4a7c7206
+- real288 (davi): sem audio novo da pessoa; audio atual vai p/ modelo: DESCASADO_PESSOA(lula)
+- real289 (lula, audio atual: O governador Jerônimo Rodrigues comanda a Bahia, um dos esta) -> 5fcc884b
+- real291 (lula, audio atual: A primeira-dama Janja se tornou uma figura constante nos not) -> 6e02066e
+- real301 (lula, audio atual: A ministra Simone Tebet tem um jeito firme e técnico de trat) -> 6f9c7f9c
+- real302 (lula, audio atual: Marina Silva é uma das vozes mais respeitadas quando o assun) -> 7b168b24
+- real303 (bolsonaro, audio atual: A deputada Tabata Amaral é um dos nomes mais conhecidos da n) -> 034ea011
+- real305 (lula, audio atual: Marina Silva deixou o Ministério do Meio Ambiente para tenta) -> 7f32214d
+- real306 (lula, audio atual: Sergio Moro venceu a disputa pelo governo do Paraná já no pr) -> 82000d18
+- real307 (davi): sem audio novo da pessoa; audio atual vai p/ modelo: DESCASADO_PESSOA(lula)
+- real342 (lula, audio atual: Nicolas Ferreira pode assumir um dos cargos mais importantes) -> 86712a6a
+- real351 (lula, audio atual: Briga de gigantes em Brasília. Nicolas Ferreira bate de fren) -> 8b7c14ed
+- real353 (trump, audio atual: Onde você vai nascer dessa vez? Avaí! Na cidade de Romolulu,) -> 4bb79809
+- real361 (tarcisio): sem audio novo da pessoa; audio atual vai p/ modelo: DESCASADO_PESSOA(lula)
+- real362 (tarcisio): sem audio novo da pessoa; audio atual vai p/ modelo: DESCASADO_PESSOA(davi)
+- real369 (lula, audio atual: O pesadelo de Hugo Mota começou. Nicolas Ferreira pode entra) -> 9f556788
+- real391 (lula, audio atual: Nicolas Ferreira acaba de se revoltar contra um acordo do PL) -> a3081e37
+- real9979 (lula, audio atual: Onde você vai nascer dessa vez? Coreia do Norte, o segundo p) -> b181d075
+- real9981 (lula, audio atual: Onde você vai nascer dessa vez? A Feganistão! Nossa! Que sor) -> cd9606ec
+- real9982 (lula, audio atual: Onde você vai nascer dessa vez? República Dominicana! Na cid) -> d66619b4
+- real9983 (lula, audio atual: Onde você vai nascer dessa vez? Tristão da Cunha, na vila de) -> e6f27e7a
+- real9985 (lula, audio atual: Onde você vai nascer dessa vez? Índia! Na cidade de Mumbai, ) -> f11e392e
+- real9987 (lula, audio atual: Onde você vai nascer dessa vez? Japão, na cidade de Tokyo. S) -> f57f6aee

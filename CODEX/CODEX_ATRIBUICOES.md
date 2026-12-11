@@ -1,0 +1,6 @@
+# O QUE O CODEX (MATUTO) FAZ - para o Frente assumir se o Codex cair (18/11).
+1. REVISAO: para cada video no PDA, ler qc_realN.jpg + checklist_realN.md contra CHECKLIST_PRODUCAO/REGRAS e gravar troca_frente_codex\revisoes\REVISAO_realN.md (max 12 linhas, por tempo/take; so le).
+2. MELHORIAS DE EDICAO: sugerir transicoes, efeitos, ritmo, trilha sonora que elevem o video (sem flash/P&B/espelho/tela escura); Frente aplica.
+3. MIDIA IA com o ChatGPT (ferramenta nativa do Codex): a partir de foto do personagem principal/antagonista, gerar FOTOS e VIDEOS animados 9:16 (cima) e horizontais (baixo): dedo do meio, apontando, gritando, chorando, atras das grades, gargalhada, bracos levantados. Salvar como <pessoa>_cima_NN / <pessoa>_baixo_NN em banco_novo\_dedo\<pessoa>\ (via troca_frente_codex\entregas\). Se o Codex cair: o Frente gera estas midias com o que tiver (fotos do ChatGPT do usuario) ou usa HOOK_H=0.
+4. Navegador (Instagram/ChatGPT) em aba propria: playwright_edge; CODEX\RUNBOOKS.md.
+5. VIDEO IA via ChatGPT Plus do usuario (Edge logado): animar fotos modificadas em video 9:16 (cima) e 16:9 (baixo). Nativo do Codex: so imagens (image_gen). Teste 18/11: o 1o flavio_baixo_01.png saiu com rosto errado -> sempre conferir rosto da referencia.

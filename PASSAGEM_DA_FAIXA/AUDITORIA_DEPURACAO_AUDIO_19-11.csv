@@ -1,0 +1,81 @@
+﻿realN;pessoa_video;origem_audio;cita_pessoa;termos_mapa;termos_desenho;flag;inicio_fala
+216;trump;narrado;3;3;0;OK;Trump voltou da China de mãos vazias, e quem comemorou foi a Rússia. Depois do encontro entre Trump e Xi Jinping em Pequim, a análise que ci
+225;lula;extraido;0;0;0;DESCASADO_PESSOA(bolsonaro);Cleitinho acaba de revelar um grande corte de gastos em Minas Gerais, e olha só o que a esquerda está achando disso. Nas últimas horas, o go
+229;bolsonaro;extraido;14;0;0;OK;Flávio Bolsonaro acaba de soltar uma bomba e diz que o dono de Trump não reconhece mais um Brasil como uma democracia. Flávio Bolsonaro afir
+238;trump;narrado;3;1;0;OK;Os Estados Unidos pararam. Por mais de quatro horas, nenhum avião decolou em todo o país, depois de uma falha no sistema de comunicação que 
+242;trump;narrado;2;1;0;OK;Donald Trump mudou a forma de fazer política no mundo inteiro, e quem ainda não percebeu está ficando para trás. Ele fala direto com o eleit
+244;davi;narrado;2;0;0;OK;O senador Davi Alcolumbre tem um papel que poucos entendem direito, mas que decide muita coisa no país. Quem preside o Senado controla a pau
+246;moraes;narrado;1;1;0;OK;O ministro Alexandre de Moraes é um dos nomes mais comentados do país, e todo mundo tem opinião sobre ele. Para uns, é o guardião das instit
+249;tarcisio;narrado;1;0;0;OK;O governador Tarcísio de Freitas virou assunto obrigatório sempre que se fala em futuro da direita. Ele tem um perfil técnico, entrega obras
+252;putin;narrado;2;6;0;TALVEZ_MAPA;Vladimir Putin continua sendo uma peça central no xadrez mundial, e cada movimento dele é estudado por governos de todos os continentes. Ele
+253;lula;narrado;0;3;0;DESCASADO_MAPA;O vice-presidente Geraldo Alckmin tem um estilo discreto, e talvez seja justamente isso que o torna tão útil dentro do governo. Ele não faz 
+254;obama;narrado;1;0;0;OK;Barack Obama continua sendo uma das vozes mais ouvidas do mundo, mesmo anos depois de deixar a Casa Branca. Quando ele fala, o mundo para pa
+255;trump;extraido;2;1;0;OK;A relação entre Estados Unidos e Brasil entrou numa fase que exige muito o jogo de cintura. Donald Trump tata comércio como uma negociação p
+258;lula;narrado;1;1;0;OK;A política externa do presidente Lula divide opiniões e gera conversas acaloradas. Ele gosta de se apresentar como um líder que conversa com
+269;davi;narrado;0;0;0;DESCASADO_PESSOA(moraes);A relação entre o Senado e o Supremo Tribunal Federal passa por um momento de muita tensão, e o cidadão sente os efeitos mesmo sem perceber.
+277;lula;narrado;0;1;0;DESCASADO_PESSOA(bolsonaro);A indústria brasileira precisa de ajuda, e o vice-presidente Alckmin assumiu a missão de conversar com quem produz. Ele visita fábricas, esc
+279;obama;narrado;2;0;0;OK;A política americana está dividida de um jeito que poucos imaginavam, e Barack Obama continua sendo uma referência para o lado democrata. El
+280;maduro;narrado;4;8;0;OK;A América do Sul vive um momento de muitas incertezas, e a Venezuela é parte central dessa conversa. A economia do país passou por anos de d
+281;lula;narrado;0;0;0;DESCASADO_PESSOA(bolsonaro);O deputado André Janones ficou conhecido pelo uso intenso das redes sociais, e isso mudou a maneira como muitos políticos se comunicam. Ele 
+282;lula;narrado;0;0;0;DESCASADO_PESSOA(bolsonaro);A ex-presidente Dilma Rousseff ainda é lembrada em muitas conversas sobre economia e política, e o seu governo continua sendo usado como exe
+283;bolsonaro;narrado;2;0;0;OK;Michelle Bolsonaro virou uma das vozes mais ouvidas da direita, principalmente entre o público feminino e cristão. Ela tem um estilo mais ca
+288;davi;narrado;0;0;0;DESCASADO_PESSOA(lula);O senador Cleitinho Azevedo surgiu na política com um jeito direto e uma linguagem simples, e isso o fez ganhar muita popularidade em Minas 
+289;lula;narrado;0;1;0;DESCASADO_PESSOA(bolsonaro);O governador Jerônimo Rodrigues comanda a Bahia, um dos estados mais importantes do Nordeste, com economia diversa e uma cultura que influen
+290;moraes;narrado;1;0;1;OK;O ministro André Mendonça tem um estilo reservado dentro do Supremo, e muita gente só percebe a sua importância quando um voto dele muda o r
+291;lula;narrado;0;0;0;DESCASADO_PESSOA(bolsonaro);A primeira-dama Janja se tornou uma figura constante nos noticiários, e a presença dela em eventos oficiais gera debate. Os apoiadores dizem
+293;moraes;narrado;1;1;0;OK;O ministro Gilmar Mendes é um dos juízes mais experientes do Supremo e sempre foi conhecido por falar com franqueza. Em entrevistas e evento
+297;bolsonaro;narrado;2;0;0;OK;O Senado Federal tem se tornado palco de debates intensos, e Flávio Bolsonaro costuma estar no meio deles. Ele usa a tribuna para defender p
+298;moraes;narrado;2;0;0;OK;Os ministros do Supremo estão mais expostos do que nunca, e cada fala em evento público vira polêmica. Alexandre de Moraes aparece com frequ
+300;tarcisio;narrado;1;1;0;OK;São Paulo é o estado mais rico do país, e o governador Tarcísio de Freitas sabe que cada resultado de lá vira argumento nacional. Quando uma
+301;lula;narrado;0;0;1;DESCASADO_PESSOA(bolsonaro);A ministra Simone Tebet tem um jeito firme e técnico de tratar o orçamento, e isso a diferencia de muitos políticos. Ela explica números com
+302;lula;narrado;0;2;0;DESCASADO_PESSOA(bolsonaro);Marina Silva é uma das vozes mais respeitadas quando o assunto é meio ambiente, e sua trajetória mostra uma combinação rara de convicção e p
+303;bolsonaro;narrado;0;3;0;DESCASADO_MAPA;A deputada Tabata Amaral é um dos nomes mais conhecidos da nova geração na política, e sua trajetória chama atenção desde o início. Ela veio
+305;lula;narrado;0;1;0;DESCASADO_PESSOA(bolsonaro);Marina Silva deixou o Ministério do Meio Ambiente para tentar uma vaga no Senado por São Paulo, e o eleitor paulista escolheu outros nomes. 
+306;lula;narrado;0;1;0;DESCASADO_PESSOA(bolsonaro);Sergio Moro venceu a disputa pelo governo do Paraná já no primeiro turno e vai trocar o Senado pelo Palácio Iguaçu. Para os apoiadores, é a 
+307;davi;narrado;0;0;0;DESCASADO_PESSOA(lula);Cleitinho Azevedo foi eleito governador de Minas Gerais e saiu do Senado direto para o comando do segundo maior colégio eleitoral do país. A
+310;lula;extraido;7;2;0;OK;Carlos Bolsonaro foi pra cima de Lula, olha só o que ele disse após o presidente deixar o Brasil nas últimas horas. O senador eleito por San
+311;davi;extraido;2;0;0;OK;Por essa do Nicolás Ferreira, o Senado não esperava. O Senado abriu uma licitação de R $ 6 milhões em celulares. São 425 aparelhos para sena
+312;lula;extraido;1;0;0;OK;Demitido, Krakneto perde programa na Band, o Krakneto acaba de perder um dos seus programas na televisão, e o motivo está gerando um debate 
+315;lula;extraido;1;0;0;OK;Nicolas Ferreira pode assumir um dos cargos mais importantes do Brasil e olha só o que ele disse sobre, nas últimas horas, o deputado federa
+316;lula;extraido;7;2;0;OK;Carlos Bolsonaro foi pra cima de Lula, olha só o que ele disse após o presidente deixar o Brasil nas últimas horas. O senador eleito por San
+342;lula;extraido;0;0;0;DESCASADO_PESSOA(motta);Nicolas Ferreira pode assumir um dos cargos mais importantes do Brasil, e olha só o que ele disse sobre, nas últimas horas, o deputado feder
+348;lula;extraido;2;3;0;OK;Vergonha, Lula acaba de passar por um dos maiores vexames do governo brasileiro diante dos olhos do mundo inteiro. Um constrangimento sem pr
+351;lula;extraido;0;1;0;DESCASADO_PESSOA(motta);Briga de gigantes em Brasília. Nicolas Ferreira bate de frente com o presidente do PL. Valdemar costa neto. E a razão é uma negociação que p
+353;trump;extraido;0;3;1;DESCASADO_MAPA;Onde você vai nascer dessa vez? Avaí! Na cidade de Romolulu, só um em cada 9 mil bebês do mundo nasce aqui. Em 2024 foram uns 15 mil. Você é
+361;tarcisio;extraido;0;1;0;DESCASADO_PESSOA(lula);Explicando todas as cidades de São Paulo. Episódio de hoje, Barueri. Barueri fica a uns 26 km da Praça da Sé, e a castelo branco corta a cid
+362;tarcisio;extraido;0;2;0;DESCASADO_PESSOA(davi);Explicando todas as cidades de São Paulo. Episódio de hoje, Diadema. Diadema fica colada na capital, há uns 17 quilômetros da Praça da Serra
+363;bolsonaro;extraido;6;1;0;OK;E se Flávio Bolsonaro tivesse ganhado a eleição, com base nas promessas da campanha, veja como poderiam ser os próximos quatro anos. Em 1 de
+366;lula;extraido;4;0;0;OK;Já fez o seu PIX para o PT? De R $13! O Lula ganhou a eleição, e agora o partido abriu uma vaquinha para pagar as contas da campanha. O valo
+369;lula;extraido;0;0;0;DESCASADO_PESSOA(motta);O pesadelo de Hugo Mota começou. Nicolas Ferreira pode entrar na disputa pela presidência da Câmara dos Deputados em 2027. Mesmo com apenas 
+371;flavio;extraido;4;0;0;OK;Flávio Bolsonaro acaba de bater de frente com a direção do PL e olha só o que vai acontecer no Brasil. Nas últimas horas, o senador Flávio B
+375;trump;extraido;2;3;0;OK;A inteligência da China deu o mapa dos alvos americanos para o Irã? Um relatório vazado do Pentágono chocou o Ocidente ao revelar como os mí
+377;trump;extraido;2;10;0;TALVEZ_MAPA;Dá pra acreditar no que a China acabou de fazer? Xi Jinping espalhou mais de 100 navios e dois porta -aviões pelo Oceano Pacífico. Tudo acon
+380;moro;extraido;7;2;0;OK;Sérgio Moro está preparando seu governo e olha só o que ele prometeu fazer quando assumir o Paraná. Nas últimas horas, Sérgio Moro começou o
+381;trump;extraido;11;2;0;OK;A briga está feia. O presidente dos Estados Unidos, Donald Trump, acaba de fazer um novo alerta para outro presidente de esquerda do nosso c
+384;davi;extraido;5;0;0;OK;Confirmado agora, Alcolumbre avisa que tem votos para se reeleger presidente do Senado e já deixou claro que não vai pautar nenhum pedido de
+385;moro;extraido;5;0;0;OK;Bomba em Brasília! Gilmar Mendes partiu para cima de Sérgio Moro, após o governador eleito do Paraná, comentar a anulação da condenação de L
+388;flavio;extraido;3;1;0;OK;Tarsízio de Freitas não apoia o que Flávio está fazendo nos Estados Unidos. O governador reeleito de São Paulo, Tarsízio de Freitas, republi
+390;lula;extraido;1;0;0;OK;Valdemar avisou e Nicolás não quis ouvir. O PL pode perder 150 cargos, mas Nicolás Ferreira prefere abrir mão de poder a apoiar Hugo Mota. S
+391;lula;extraido;0;0;0;DESCASADO_PESSOA(bolsonaro);Nicolas Ferreira acaba de se revoltar contra um acordo do PL e olha só o que está acontecendo! Nas últimas horas, o deputado Nicolas Ferreir
+392;moraes;extraido;12;0;0;OK;Alexandre de Moraes sentou ontem na cadeira de presidente do Supremo, e se nada mudar, ela vai ser dele de vez em menos de um ano. Calma! El
+393;lula;extraido;7;2;0;OK;Carlos Bolsonaro partiu para cima de Lula e olha só o que ele disse após o presidente deixar o Brasil. Recentemente, o senador eleito por Sa
+394;lula;extraido;2;0;0;OK;O PT pediu 7 milhões no PIX, e o povo mandou 11 mil. O partido lançou uma vaquinha pedindo o PIX de 13 reais, o número do PT, pra pagar as c
+395;flavio;extraido;4;2;0;OK;Tarsízio de Freitas sobe o tom e solta a declaração explosiva sobre Flávio Bolsonaro. O clima esquentou, o governador eleito de São Paulo di
+396;trump;extraido;5;3;0;OK;A briga está feia. O presidente dos Estados Unidos, Donald Trump, acaba de receber o aviso final enviado pelo presidente do Irã e ele decide
+397;flavio;extraido;4;0;0;OK;Urgente, Flávio Bolsonaro desafia Lula, diz que pode voltar antes do previsto e faz previsão sobre o Brasil, em entrevista a Reuters em Wash
+398;lula;extraido;4;1;0;OK;Lula acaba de receber uma notícia inesperada que pode colocar o resultado das eleições deste ano em risco. Uma nova decisão do TSE trouxe a 
+399;bolsonaro;extraido;9;1;0;OK;Atenção, Brasil! Flávio Bolsonaro acaba de fazer uma declaração que está repercutindo na política brasileira. Diretamente dos Estados Unidos
+400;lula;extraido;1;0;0;OK;Nicolas Ferreira pode assumir um dos cargos mais importantes do Brasil e olha só o que ele disse sobre, nas últimas horas, o deputado federa
+401;lula;extraido;2;1;0;OK;O Tribunal Superior Eleitoral acaba de aceitar o pedido do Partido Novo e deu início à apuração que pede a caçação da chapa de Lula e Gerald
+402;flavio;extraido;4;0;0;OK;Flávio Bolsonaro acaba de bater de frente com a direção do PL e olha só o que vai acontecer no Brasil. Nas últimas horas, o senador Flávio B
+69;lula;extraido;5;1;0;OK;Lula recebeu uma notícia surpreendente que pode mudar o resultado das eleições desse ano. Recentemente, uma nova decisão do Tribunal Superio
+9978;lula;extraido;3;1;0;OK;Por que tempo a artista faz o ele? A resposta rápida? Mais de 35 milhões de reais. Calma que eu vou te explicar. Funciona assim. Você paga i
+9979;lula;extraido;0;8;0;DESCASADO_MAPA;Onde você vai nascer dessa vez? Coreia do Norte, o segundo país mais feliz do mundo. Na cidade de Pyongyang, uma chance em 400. Parabéns! Es
+9980;lula;extraido;1;0;0;OK;Onde você vai nascer dessa vez? Somália! Na cidade de Mogadício. Uma chance em 160 no mundo. Essa é a Ayan. Ela nasce numa cidade de quase 3
+9981;lula;extraido;0;3;0;DESCASADO_MAPA;Onde você vai nascer dessa vez? A Feganistão! Nossa! Que sorte a sua! Na cidade de Cabul, uma sença em 110. Você se chama Máriel. Nasce numa
+9982;lula;extraido;0;0;0;DESCASADO_PESSOA(bolsonaro);Onde você vai nascer dessa vez? República Dominicana! Na cidade de Santo Domingo. Uma chance em 650. Esse é o Brian. É o Brian, só que Domin
+9983;lula;extraido;0;7;0;DESCASADO_MAPA;Onde você vai nascer dessa vez? Tristão da Cunha, na vila de Edimburgo dos Sete Mares. Uma chance em 100 milhões! Aqui nasce só um bebê por 
+9985;lula;extraido;0;2;1;DESCASADO_PESSOA(bolsonaro);Onde você vai nascer dessa vez? Índia! Na cidade de Mumbai, uma e cada seis bebês do mundo nasce aqui. Você é o Arav, nasceu numa cidade de 
+9986;moro;extraido;1;10;0;TALVEZ_MAPA;Onde você vai nascer dessa vez? Cabo verde. Na ilha de São Vicente. Só um em cada 15 mil bebês do mundo nasce aqui. Dez ilhas vulcânicas per
+9987;lula;extraido;0;0;0;DESCASADO_PESSOA(bolsonaro);Onde você vai nascer dessa vez? Japão, na cidade de Tokyo. Só um em cada 190 bebês do mundo nasce aqui. Esse número cai todo ano. Você é o N
+9988;lula;extraido;3;1;0;OK;Milley acaba de fazer um anúncio surpreendente na Argentina e olha só o que os aliados de Lula estão fazendo. Nas últimas horas, o president

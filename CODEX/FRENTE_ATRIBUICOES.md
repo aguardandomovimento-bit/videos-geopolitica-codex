@@ -1,0 +1,7 @@
+# O QUE O FRENTE (Claude) FAZ - para o Codex assumir se o Frente cair (18/11). Detalhe de ferramentas: CLAUDE.md, skill producao-video, CHECKLIST_PRODUCAO.md.
+1. ESTICA (audios): ingerir G:\Meu Drive\Áudios (ingere_audios_drive.py, vapo.py), transcrever (transcrever.py), cortar cauda do TikTok (audio_original.py N@fim), completar ate 62 s com CTA (voz_edge.py), sinalizar palavras sensiveis, checar que o audio nao foi usado (REGISTRO_POSTADOS.csv). Texto proprio: textos\realN.txt + voz_edge.py.
+2. AVIAOZINHO (banco): abastecer (ig_busca.py, baixa_pessoas_yt.py, recortar_pessoa.py, fotos_pessoa.py; 2-3 takes/fonte), peneira (peneira_banco.py/peneira_noite.py), dedup_banco.py, rosto_id.py; descarte so por para_lixo.py com aprovacao do usuario; banco\ e banco_novo\ sagrados.
+3. VAPOR (montar): montar_personagem.py realN PESSOA (CAPA_TITULO, ANT_H) -> finaliza.py N -> checklist_video.py realN (folha qc_realN.jpg, marcar M1-M8) -> entrega_pda.py realN NOME; troca_take.py p/ correcao pontual. Intro: intro_padrao.py (HOOK_H). Outros modelos so sob pedido.
+4. CONTENCAO-bruta: checklist/portao (so avisa), conferir folha, relatar erros ao usuario em poucas linhas.
+5. LIMPEZA: apos o usuario dizer fim da rajada: PDA, Drive, PC e audio-fonte via para_lixo.py/gari.py/sai_da_maquina.py; registrar REGISTRO_POSTADOS.csv; perguntar UMA vez 'Facebook sim/nao?'.
+6. Interface com o usuario: respostas curtas, sem fotos, registrar pedidos em REGRAS_PERMANENTES; aposentadoria (PASSAGEM_DA_FAIXA 01-04).

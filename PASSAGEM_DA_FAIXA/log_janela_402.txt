@@ -1,0 +1,80 @@
+DESTINO (a marca d agua define a conta que vai POSTAR): pendentes por conta -> {'Gustavo Malaco': 3, 'Joao Marcelo': 2, 'Nando Nobre': 1, 'Ronaldo Batista': 1} | livres: ['cassio.braga37', 'George Matias', 'Francisco Limeira', 'flavio.bomtempo', 'Luiz Monteiro', 'snia.tramonta', 'Daniel Calabresa', 'Ricardo Machado Gomes', 'Fagner Zema', 'Narudo']
+TEMPLATE DA CONTA: Ricardo Machado Gomes | padrao chevron | acento [255, 40, 40]
+AVISO: audio 64.8s > 64 s (regra 62-64)
+real402: audio 64.8s -> video 64.8s, 179 palavras, marca "Ricardo Machado Gomes"
+REQUISITOS DO MODELO JANELA (conferir na AUDITORIA no fim):
+  - capa no 0 s com manchete que some em <=0.6 s e nao cobre rosto
+  - EFEITO DE INTRODUCAO apos a capa (pop + cutout gigante)
+  - transicoes UNICAS na timeline toda
+  - fundo com design/layout/TEXTOS ricos e proprios por video+conta
+  - marca d agua circular (esq. embaixo) com nome da conta
+  - setinha unica/animada nos ultimos 10 s
+  - legenda propria (fonte/cor/posicao) por video
+  - CUTOUT: 3-4 por video, com ROSTO, opaco, nota por take
+  - fotos SEMPRE com efeito; b-roll so fechado com a fala
+  - RATEIO probabilistico conforme a transcricao (ver relatorio)
+  - demanda baixada ANTES (pessoas citadas); fallback antagonistas>aliados>tema
+  - duracao 62-64 s
+  - TEMPLATE da conta (janela_contas.json)
+  - MESCLA ao cutout: tarja nome/cargo + polaroid flutuante (cutout max 2)
+  - marca so de conta MONETIZADA
+  - FOTO/TAKE nunca achatado (cover, sem distorcer proporcao) e sem loop/emenda repetida
+  - layout externo em CORES FORTES e OPACAS (sem branco/transparencia)
+  - setinha 100% SOLIDA
+  - legenda com design variado por video
+  - zoom de introducao bem visivel apos o 0 s
+  - letreiro de terceiros nos takes NAO e falha
+  - video aprovado nao se refaz; 1 por vez; banco so por demanda (pos_download.py apos baixar; alimenta_broll.py p/ b-roll)
+ELENCO (citados no audio): ['flavio', 'motta', 'valdemar', 'nikolas']
+segmentos: 32 pessoas: ['flavio', 'motta', 'nikolas', 'valdemar']
+extras visuais: ['_cantos', '_aovivo', '_progresso', '_chip', '_ticker', '_datahora', '_emfoco', '_barras2', '_brilho', '_lateral', '_hex']
+fundo: chevron ALERTA (255, 40, 40)
+RATEIO alvo (probabilistico, pela transcricao): foto 16% (5) | b-roll+anim 17% (5: b-roll 3, anim 2) | pessoas = resto; nomes citados 38%, janelas com b-roll 16%, com valor/prazo 12%
+anim estilo: aneis PRIORITÁRIA
+anim estilo: burst ENQUANTO
+inserts: [(3, 'foto'), (6, 'foto'), (8, 'foto'), (10, 'foto'), (12, 'broll'), (16, 'anim'), (19, 'foto'), (21, 'broll'), (27, 'broll'), (29, 'anim')]
+cutouts em [18]
+tarjas nome/cargo em [7, 15, 23, 30] | polaroids em [11, 26]
+[ WARN:0@0.203] global net_impl_backend.cpp:345 cv::dnn::dnn5_v20260605::Net::Impl::setPreferableTarget Targets are not supported by the new graph engine for now
+seg 0 flavio pessoa flavio_DfqPuF4p-hI_0312.mp4 
+seg 1 motta pessoa motta_DedJzWCxSBC_0029.mp4 
+seg 2 valdemar pessoa valdemar_DfFHTPqSRSz_0034.mp4 
+seg 3 flavio foto 104752660.jpg 
+seg 4 flavio pessoa ant_flavio_012_t11.mp4 
+seg 5 motta pessoa motta_De8QtQnx6mN_0035.mp4 
+seg 6 flavio foto 74175592.jpg 
+seg 7 nikolas pessoa nikolas_DY0V0JKv3O1_0021.mp4 
+seg 8 flavio foto 104752660.jpg 
+seg 9 flavio pessoa ant_flavio_020_t6.mp4 
+seg 10 flavio foto 76270862.jpg 
+seg 11 motta pessoa motta_DfvWScGIqrn_0029.mp4 
+seg 12 flavio broll congresso_287393.mp4 
+seg 13 motta pessoa motta_DbmTFlrRLTi_0026.mp4 
+seg 14 valdemar pessoa valdemar_DViuxcxiYul_0025.mp4 
+seg 15 flavio pessoa flavio_DfZknsHpKUI_0310.mp4 
+seg 16 flavio anim anim_16.mp4 
+seg 17 valdemar pessoa valdemar_DekOP63KjX-_0011.mp4 
+cutout nota 0.35 rosto-ok (parc 0.05 fill 0.67 nit 34) ant_flavio_020_t6.mp4
+cutout nota 0.06 sem-rosto (parc 0.03 fill 0.68 nit 21) ant_flavio_037_t8.mp4
+cutout nota 0.06 sem-rosto (parc 0.02 fill 0.67 nit 17) ant_flavio_037_t3.mp4
+seg 18 flavio pessoa flavio_-7ZIOMwwbMU_0257.mp4 cutout ud
+seg 19 nikolas foto foto19.jpg 
+seg 20 flavio pessoa flavio_DfYd7-bpg9W_0309.mp4 
+seg 21 flavio broll congresso_174299.mp4 
+seg 22 nikolas pessoa nikolas_De7ruIKyEKF_0012.mp4 
+seg 23 nikolas pessoa nikolas_DOuX1KFAMJd_0004.mp4 
+seg 24 flavio pessoa flavio_De5MvzUJ6TF_0279.mp4 
+seg 25 motta pessoa motta_DeQOkt9x3wn_0036.mp4 
+seg 26 valdemar pessoa valdemar_Dfs3qFzTPAM_0036.mp4 
+seg 27 flavio broll congresso_168415.mp4 
+seg 28 flavio pessoa ant_flavio_044_t4.mp4 
+seg 29 flavio anim anim_29.mp4 
+seg 30 flavio pessoa ant_flavio_036_t7.mp4 
+seg 31 nikolas pessoa nikolas_DCb77TgMjx4_0016.mp4 
+transicoes unicas: 31 de 31
+setinha: dupla (255, 40, 40)
+legenda: Tahoma 56 &H005050FF grupo 3
+capa 0 s: FLAVIO BATE DE FRENTE|COM A DIRECAO DO PL
+RATEIO REAL: pessoas 22 (69%) | foto 5 (16%) | anim 2 (6%) | b-roll 3 (9%) | cutouts 1 (com rosto 1 de 3 testados)
+AUDITORIA: OK TAKE INICIAL com rosto inteiro (nao recortado) | OK capa no 0 s <= 0.8 s | OK introducao (pop + cutout gigante) | OK transicoes unicas | OK cutouts por video <= 4 (usados 1) | OK cutout gigante com rosto | OK setinha nos ultimos 10 s | OK marca d agua esquerda | OK elementos de layout >= 9 | FALHOU duracao 62-64 s (64.8)
+PRONTO extrair/postar/v3_real402_janela.mp4 64.8 s

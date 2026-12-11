@@ -1,0 +1,78 @@
+TEMPLATE DA CONTA: Nando Nobre | padrao aneis | acento [255, 60, 0]
+real415: audio 63.0s -> video 63.0s, 217 palavras, marca "Nando Nobre"
+REQUISITOS DO MODELO JANELA (conferir na AUDITORIA no fim):
+  - capa no 0 s com manchete que some em <=0.6 s e nao cobre rosto
+  - EFEITO DE INTRODUCAO apos a capa (pop + cutout gigante)
+  - transicoes UNICAS na timeline toda
+  - fundo com design/layout/TEXTOS ricos e proprios por video+conta
+  - marca d agua circular (esq. embaixo) com nome da conta
+  - setinha unica/animada nos ultimos 10 s
+  - legenda propria (fonte/cor/posicao) por video
+  - CUTOUT: 3-4 por video, com ROSTO, opaco, nota por take
+  - fotos SEMPRE com efeito; b-roll so fechado com a fala
+  - RATEIO probabilistico conforme a transcricao (ver relatorio)
+  - demanda baixada ANTES (pessoas citadas); fallback antagonistas>aliados>tema
+  - duracao 62-64 s
+  - TEMPLATE da conta (janela_contas.json)
+  - MESCLA ao cutout: tarja nome/cargo + polaroid flutuante (cutout max 2)
+  - marca so de conta MONETIZADA
+  - FOTO/TAKE nunca achatado (cover, sem distorcer proporcao) e sem loop/emenda repetida
+  - layout externo em CORES FORTES e OPACAS (sem branco/transparencia)
+  - setinha 100% SOLIDA
+  - legenda com design variado por video
+  - zoom de introducao bem visivel apos o 0 s
+  - letreiro de terceiros nos takes NAO e falha
+  - video aprovado nao se refaz; 1 por vez; banco so por demanda (pos_download.py apos baixar; alimenta_broll.py p/ b-roll)
+ELENCO (citados no audio): ['lula', 'flavio', 'davi', 'janones']
+segmentos: 31 pessoas: ['davi', 'flavio', 'janones', 'lula']
+extras visuais: ['_cantos', '_aovivo', '_progresso', '_chip', '_ticker', '_datahora', '_emfoco', '_barras2', '_brilho', '_lateral', '_estrelas']
+fundo: aneis DIRETO DE BRASÍLIA (255, 60, 0)
+RATEIO alvo (probabilistico, pela transcricao): foto 14% (4) | b-roll+anim 16% (5: b-roll 3, anim 2) | pessoas = resto; nomes citados 3%, janelas com b-roll 16%, com valor/prazo 35%
+anim estilo: barras MILHÕES
+anim estilo: burst ENCOLHEU
+inserts: [(4, 'broll'), (9, 'broll'), (11, 'foto'), (14, 'foto'), (19, 'anim'), (21, 'foto'), (25, 'anim'), (27, 'foto')]
+cutouts em [17]
+tarjas nome/cargo em [6, 13, 22, 29] | polaroids em [8, 24]
+[ WARN:0@0.306] global net_impl_backend.cpp:345 cv::dnn::dnn5_v20260605::Net::Impl::setPreferableTarget Targets are not supported by the new graph engine for now
+take inicial trocado (rosto cortado): ant_flavio_044_t4.mp4 -> flavio_De364IXJBMi_0273.mp4
+seg 0 lula pessoa ant_lula_013_t4.mp4 
+seg 1 flavio pessoa flavio_De364IXJBMi_0273.mp4 
+seg 2 davi pessoa davi_up-davialcolumbre-20261016-reel-4009283543106669909-1-4009283543106669909_0307.mp4 
+seg 3 lula pessoa lula_Deram70O-rg_0351.mp4 
+seg 4 lula broll ig_DY7hOzCzxPT.mp4 
+seg 5 flavio pessoa ant_flavio_037_t7.mp4 
+seg 6 lula pessoa ant_lula_058_t6.mp4 
+seg 7 janones pessoa janones_pgtw7BWs_0013.mp4 
+seg 8 lula pessoa lula_iS8DiqdL82s_0198.mp4 
+seg 9 lula broll ig_DVY4G9dAIga.mp4 
+seg 10 davi pessoa davi_UAOKCBVI_0043.mp4 
+seg 11 janones foto 133219650.jpg 
+seg 12 lula pessoa ant_lula_057_t7.mp4 
+seg 13 flavio pessoa flavio_-7ZIOMwwbMU_0253.mp4 
+seg 14 davi foto 50621183.jpg 
+seg 15 lula pessoa lula_AZ1ulkgaitg_0275.mp4 
+seg 16 lula pessoa ant_lula_022_t4.mp4 
+cutout nota 0.20 rosto-ok (parc 0.77 fill 0.33 nit 146) ant_flavio_044_t2.mp4
+cutout nota 0.13 sem-rosto (parc 0.04 fill 0.66 nit 43) flavio_up-flavio-009_0277.mp4
+cutout nota 0.73 rosto-ok (parc 0.07 fill 0.56 nit 34) flavio_up-flavio-017_0299.mp4
+seg 17 flavio pessoa flavio_up-flavio-015_0293.mp4 cutout ud
+seg 18 lula pessoa ant_lula_035_t1.mp4 
+seg 19 janones anim anim_19.mp4 
+seg 20 lula pessoa lula_u6oD7F6WJLw_0285.mp4 
+seg 21 lula foto 129124182.jpg 
+seg 22 davi pessoa davi_up-davialcolumbre-20260817-reel-3965950926357178099-1-3965950926357178099_0295.mp4 
+seg 23 janones pessoa janones_DfgdY4txVlx_0033.mp4 
+seg 24 lula pessoa ant_lula_037_t1.mp4 
+seg 25 flavio anim anim_25.mp4 
+seg 26 davi pessoa davi_7drRzGwz1gE_0219.mp4 
+seg 27 lula foto 161523124.jpg 
+seg 28 lula pessoa ant_lula_031_t7.mp4 
+seg 29 flavio pessoa flavio_up-flavio-016_0297.mp4 
+seg 30 lula pessoa ant_lula_040_t8.mp4 
+transicoes unicas: 30 de 30
+setinha: bloco (255, 60, 0)
+legenda: Verdana 50 &H004090FF grupo 4
+capa 0 s: DOLAR DISPARA|GOVERNO LULA
+RATEIO REAL: pessoas 23 (74%) | foto 4 (13%) | anim 2 (6%) | b-roll 2 (6%) | cutouts 1 (com rosto 2 de 3 testados)
+AUDITORIA: OK TAKE INICIAL com rosto inteiro (nao recortado) | OK capa no 0 s <= 0.8 s | OK introducao (pop + cutout gigante) | OK transicoes unicas | OK cutouts por video <= 4 (usados 1) | OK cutout gigante com rosto | OK setinha nos ultimos 10 s | OK marca d agua esquerda | OK elementos de layout >= 9 | OK duracao 62-64 s (63.0)
+PRONTO extrair/postar/v3_real415_janela.mp4 63.0 s

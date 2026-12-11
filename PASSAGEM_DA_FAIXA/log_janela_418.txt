@@ -1,0 +1,78 @@
+AVISO: audio 64.7s > 64 s (regra 62-64)
+real418: audio 64.7s -> video 64.7s, 158 palavras, marca "Joao Marcelo"
+REQUISITOS DO MODELO JANELA (conferir na AUDITORIA no fim):
+  - capa no 0 s com manchete que some em <=0.6 s e nao cobre rosto
+  - EFEITO DE INTRODUCAO apos a capa (pop + cutout gigante)
+  - transicoes UNICAS na timeline toda
+  - fundo com design/layout/TEXTOS ricos e proprios por video+conta
+  - marca d agua circular (esq. embaixo) com nome da conta
+  - setinha unica/animada nos ultimos 10 s
+  - legenda propria (fonte/cor/posicao) por video
+  - CUTOUT: 3-4 por video, com ROSTO, opaco, nota por take
+  - fotos SEMPRE com efeito; b-roll so fechado com a fala
+  - RATEIO probabilistico conforme a transcricao (ver relatorio)
+  - demanda baixada ANTES (pessoas citadas); fallback antagonistas>aliados>tema
+  - duracao 62-64 s
+  - MESCLA ao cutout: tarja nome/cargo + polaroid flutuante (cutout max 2)
+  - marca so de conta MONETIZADA
+  - FOTO/TAKE nunca achatado (cover, sem distorcer proporcao) e sem loop/emenda repetida
+  - layout externo em CORES FORTES e OPACAS (sem branco/transparencia)
+  - setinha 100% SOLIDA
+  - legenda com design variado por video
+  - zoom de introducao bem visivel apos o 0 s
+  - letreiro de terceiros nos takes NAO e falha
+  - video aprovado nao se refaz; 1 por vez; banco so por demanda (pos_download.py apos baixar; alimenta_broll.py p/ b-roll)
+ELENCO (citados no audio): ['nikolas', 'luis_felipe', 'motta']
+segmentos: 32 pessoas: ['luis_felipe', 'motta', 'nikolas']
+extras visuais: ['_cantos', '_aovivo', '_progresso', '_chip', '_ticker', '_datahora', '_emfoco', '_barras2', '_brilho', '_estrelas', '_lateral']
+fundo: diag ÚLTIMA HORA (255, 30, 130)
+RATEIO alvo (probabilistico, pela transcricao): foto 13% (4) | b-roll+anim 14% (5: b-roll 2, anim 3) | pessoas = resto; nomes citados 25%, janelas com b-roll 19%, com valor/prazo 12%
+anim estilo: barras DISPUTA
+anim estilo: burst BRAGANÇA
+anim estilo: grade MONARQUIA
+inserts: [(3, 'foto'), (9, 'broll'), (12, 'foto'), (14, 'anim'), (16, 'anim'), (18, 'anim'), (24, 'foto'), (29, 'foto')]
+cutouts em [19]
+tarjas nome/cargo em [6, 15, 23, 30] | polaroids em [10, 26]
+seg 0 nikolas pessoa nikolas_DICO4ouJkU9_0002.mp4 
+seg 1 luis_felipe pessoa luis_felipe_Df-ETY3srqt_0018.mp4 
+seg 2 luis_felipe pessoa luis_felipe_DVykqsLFFnt_0005.mp4 
+seg 3 nikolas foto foto3.jpg 
+seg 4 luis_felipe pessoa luis_felipe_DdlytXLBtc5_0015.mp4 
+seg 5 motta pessoa motta_DfDyH4QOSUf_0032.mp4 
+seg 6 nikolas pessoa nikolas_DRfx6x2EZ6L_0018.mp4 
+seg 7 luis_felipe pessoa luis_felipe_Dc-JNHmxCz1_0013.mp4 
+seg 8 motta pessoa motta_DaP9NQIxkUl_0034.mp4 
+seg 9 nikolas broll ig_DeH72oHIkzH.mp4 
+seg 10 luis_felipe pessoa luis_felipe_DJ-PXNLSFqf_0002.mp4 
+seg 11 motta pessoa motta_Da3x6Z4pg7r_0033.mp4 
+seg 12 nikolas foto foto12.jpg 
+seg 13 luis_felipe pessoa luis_felipe_DWSUPZVDTDP_0007.mp4 
+seg 14 motta anim anim_14.mp4 
+seg 15 nikolas pessoa nikolas_DfSwyGfAuA5_0019.mp4 
+seg 16 luis_felipe anim anim_16.mp4 
+seg 17 motta pessoa motta_Df97qh4oqqA_0030.mp4 
+seg 18 nikolas anim anim_18.mp4 
+[ WARN:0@1.903] global net_impl_backend.cpp:345 cv::dnn::dnn5_v20260605::Net::Impl::setPreferableTarget Targets are not supported by the new graph engine for now
+cutout nota 0.37 rosto-ok (parc 0.03 fill 0.68 nit 10) nikolas_DfSwyGfAuA5_0019.mp4
+cutout nota 0.43 rosto-ok (parc 0.17 fill 0.69 nit 94) nikolas_DfpgHYMjXbN_0026.mp4
+cutout nota 0.20 rosto-ok (parc 0.57 fill 0.60 nit 189) nikolas_DZGZVskSFAL_0022.mp4
+seg 19 nikolas pessoa nikolas_DZvx0TmiO4L_0025.mp4 cutout ud
+seg 20 motta pessoa motta_DfC31NjAdr9_0036.mp4 
+seg 21 nikolas pessoa nikolas_DRg90kSDhtl_0005.mp4 
+seg 22 luis_felipe pessoa luis_felipe_DehZIe3v4Jo_0017.mp4 
+seg 23 motta pessoa motta_DObHkAhDXyC_0032.mp4 
+seg 24 nikolas foto foto24.jpg 
+seg 25 luis_felipe pessoa luis_felipe_DZxY1i4BPZj_0011.mp4 
+seg 26 motta pessoa motta_DfDirRKlb3q_0038.mp4 
+seg 27 nikolas pessoa nikolas_DZaYjTFRxju_0024.mp4 
+seg 28 motta pessoa motta_DfDgcHDzqDq_0037.mp4 
+seg 29 motta foto 202296456.jpg 
+seg 30 nikolas pessoa nikolas_DYFTSF5x3Gd_0007.mp4 
+seg 31 luis_felipe pessoa luis_felipe_DcyGKCuxYte_0014.mp4 
+transicoes unicas: 31 de 31
+setinha: dupla (255, 45, 55)
+legenda: Segoe UI 58 &H0050FF50 grupo 3
+capa 0 s: PL QUER A CAMARA|CANDIDATO PROPRIO
+RATEIO REAL: pessoas 24 (75%) | foto 4 (12%) | anim 3 (9%) | b-roll 1 (3%) | cutouts 1 (com rosto 3 de 3 testados)
+AUDITORIA: OK capa no 0 s <= 0.8 s | OK introducao (pop + cutout gigante) | OK transicoes unicas | OK cutouts por video <= 4 (usados 1) | OK cutout gigante com rosto | OK setinha nos ultimos 10 s | OK marca d agua esquerda | OK elementos de layout >= 9 | FALHOU duracao 62-64 s (64.7)
+PRONTO extrair/postar/v3_real418_janela.mp4 64.7 s

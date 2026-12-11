@@ -1,0 +1,11 @@
+RATEIO REAL: pessoas 23 (74%) | foto 4 (13%) | anim 2 (6%) | b-roll 2 (6%) | cutouts 1 (com rosto 2 de 3 testados)
+OK TAKE INICIAL com rosto inteiro (nao recortado)
+OK capa no 0 s <= 0.8 s
+OK introducao (pop + cutout gigante)
+OK transicoes unicas
+OK cutouts por video <= 4 (usados 1)
+OK cutout gigante com rosto
+OK setinha nos ultimos 10 s
+OK marca d agua esquerda
+OK elementos de layout >= 9
+OK duracao 62-64 s (63.0)

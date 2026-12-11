@@ -1,0 +1,16 @@
+{
+  "palavras_por_linha": 3,
+  "fonte": "Arial Black",
+  "tamanho_px": 80,
+  "negrito": true,
+  "maiusculas": false,
+  "cor_texto": "#FFFFFF",
+  "cor_palavra_ativa": "#FFE600",
+  "cor_contorno": "#000000",
+  "contorno_px": 6,
+  "sombra_px": 2,
+  "posicao_y_pct": 65,
+  "margem_lateral_px": 50,
+  "largura": 1080,
+  "altura": 1920
+}

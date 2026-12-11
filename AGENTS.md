@@ -1,6 +1,7 @@
 # AGENTS.md - Codex neste projeto (videos curtos de politica/geopolitica). Enxugado 18/11; antigo em docs\_arquivo_18-11\AGENTS.md.
 Projeto: C:\Users\namor\videos-geopolitica (trabalhar SEMPRE aqui). Portugues. Respostas CURTAS (ate 3 linhas): so falha, decisao ou fim de tarefa. NUNCA enviar fotos/prints ao usuario.
 ## ORDEM ATIVA: antes de qualquer retomada, ler `ORDEM_ATIVA.md`. Uma missão explícita do usuário é autorização contínua para suas etapas normais até o estado terminal; não pedir confirmação por microetapa. Parar apenas pelas exceções escritas na ordem ativa.
+## HOOK ANTI-DESISTÊNCIA (11/12): PROIBIDO desistir de qualquer tarefa ou empurrar cliques ao usuário. Só parar ou desistir por ordem direta do usuário; se um caminho falhar, tentar outro caminho técnico até concluir.
 ## DECISÃO DE QUALIDADE: apontamento negativo é sinalizador, nunca veto. Somente o usuário recusa vídeo. Todo vídeo pronto segue ao Frente/PDA, mesmo com observação de auditoria.
 ## LEIA ANTES DE TUDO: PASSAGEM_DA_FAIXA\PROTOCOLO_ANTIGRAVITY_RAPIDO.md (OCR local sem prints, gera_identidade_pil.py, conversas curtas), CODEX\ORDEM_DIVISAO_FRENTE_CODEX_18-11.md (suas funcoes), PASSAGEM_DA_FAIXA\REGRAS_PERMANENTES_DO_USUARIO.md, REGRAS_DE_OURO_1_PAGINA.md, CHECKLIST_PRODUCAO.md, 04 e 02.
 ## SEU PAPEL (18/11): leia CODEX\ORDEM_DIVISAO_FRENTE_CODEX_18-11.md e CODEX\CODEX_ATRIBUICOES.md (revisao visual, melhorias de edicao, midia IA do ChatGPT p/ o gancho; NAO monta video, NAO posta). Conheca tambem CODEX\FRENTE_ATRIBUICOES.md: se o Claude cair, voce assume.

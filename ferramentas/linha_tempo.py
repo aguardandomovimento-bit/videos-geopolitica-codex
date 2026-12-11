@@ -251,11 +251,16 @@ for n in range(int(D * FPS)):
         if x < W and y < H and x + im.width > 0 and y + im.height > 0:
             fr.alpha_composite(im, (max(0, x), max(0, y)), (max(0, -x), max(0, -y)))
     p = palavra(t)
-    if p: txt(ImageDraw.Draw(fr), (W // 2, H - 250), p, fonte(88), cont=7)
+    try:
+        from identidades_visuais import get_identidade as _get_id
+        _id_lt = _get_id(PL.get('identidade'))
+    except Exception:
+        _id_lt = {'sub': (255, 255, 255), 'seta': (255, 30, 30), 'ac': (255, 230, 40)}
+    if p: txt(ImageDraw.Draw(fr), (W // 2, H - 250), p, fonte(88), _id_lt['sub'], cont=7)
     if t >= max(0.0, D - 10.0):
-        dx_s = int(18 * math.sin(t * 7.0)); ax, ay = W - 150 + dx_s, 1120
+        dx_s = int(18 * math.sin(t * 7.0)); ax, ay = W - 150 + dx_s, 1140
         dd = ImageDraw.Draw(fr)
-        dd.polygon([(ax - 95, ay - 26), (ax + 15, ay - 26), (ax + 15, ay - 68), (ax + 98, ay), (ax + 15, ay + 68), (ax + 15, ay + 26), (ax - 95, ay + 26)], fill=(255, 30, 30), outline=(255, 230, 40), width=6)
+        dd.polygon([(ax - 95, ay - 26), (ax + 15, ay - 26), (ax + 15, ay - 68), (ax + 98, ay), (ax + 15, ay + 68), (ax + 15, ay + 26), (ax - 95, ay + 26)], fill=_id_lt['seta'], outline=_id_lt['ac'], width=6)
     pw.stdin.write(fr.convert('RGB').tobytes())
 pw.stdin.close(); pw.wait()
 print(f'LINHA_TEMPO OK {OUT} {dur(OUT):.1f}s | cenas {len(CS)}')

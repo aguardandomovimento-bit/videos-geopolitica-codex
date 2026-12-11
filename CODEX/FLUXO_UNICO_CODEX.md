@@ -36,3 +36,8 @@
 ## 4. Divisão entre os Dois Codex
 - **Codex #1 (`CODEX\CODEX_1_PRODUCAO.md`):** opera `cel1` + `cel2` em paralelo, baixa pools inéditos, roda `filtra_takes.py`, monta `DOC` / `LT` / `JANELA` com alta sincronia e entrega no `PDA`.
 - **Codex #2 (`CODEX\CODEX_2_CAPCUT_CONTROLE.md`):** opera CapCut (voz **Adam** + trilha **12–18%**), extrai áudio/transcreve, cuida da limpeza `1:1` do banco, atualiza `PAINEL_CODEX.md` e prepara lotes/legendas/hashtags de postagem (bloco `6–12m` quebrado + regra TikTok Lite `20s`).
+
+## Regras Visuais e Infraestrutura (11/12 noite)
+- **Proporcao obrigatoria de tela**: **70% do video mostrando o personagem principal (exaltado)** e **30% mostrando o antagonista** (nao deixar o antagonista dominar nem dividir 50/50 sem foco).
+- **Celular fisico do usuario (fora do controle direto)**: abastecer diariamente com **4 videos longos** (TikTok + Facebook) e **4 videos curtos ~30s** (Facebook + YouTube) — total **8 videos/dia** enviados para ele.
+- **PC Navegador**: Facebook (perfil + pagina secundaria), TikTok e YouTube agora rodam no navegador do PC sob nosso controle.

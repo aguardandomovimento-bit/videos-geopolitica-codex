@@ -197,6 +197,11 @@ def palavra(t):
             return ws[idx].upper().strip(',.:;!?')
     return ''
 # ---- render ----
+try:
+    from identidades_visuais import get_identidade
+    _ID_TEMA = get_identidade(PL.get('identidade'))
+except Exception:
+    _ID_TEMA = {'bg': (12, 16, 28), 'ac': (255, 205, 30), 'borda': (255, 205, 30), 'sub': (255, 255, 255), 'sub_hl': (255, 220, 80), 'seta': (255, 30, 30)}
 CS = sorted(PL['cenas'], key=lambda c: c['t']); ant = None
 for c in CS: c['_e'] = rng.choice([e for e in ENTR if e != ant]); ant = c['_e']
 pw = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', PL['audio'],
@@ -208,13 +213,13 @@ for n in range(int(D * FPS)):
     fundos = PL.get('fundos') or []
     fspec = c.get('fundo') or (fundos[i % len(fundos)] if fundos else PL['fundo'])
     fr = fundo(t, fspec).convert('RGBA'); d = ImageDraw.Draw(fr, 'RGBA')
-    _draw_anim_fx(d, t, i, cor(['amarelo', 'verde', 'azul', 'vermelho'][i % 4]))
-    d.rectangle((0, 0, int(W * min(1.0, t / max(D, 1))), 14), fill=cor('amarelo'))
-    if CAB: txt(d, (W // 2, 150), CAB.upper(), FA['pp'], (255, 220, 80), cont=3)
+    _draw_anim_fx(d, t, i, _ID_TEMA['ac'] if PL.get('identidade') else cor(['amarelo', 'verde', 'azul', 'vermelho'][i % 4]))
+    d.rectangle((0, 0, int(W * min(1.0, t / max(D, 1))), 14), fill=_ID_TEMA['ac'])
+    if CAB: txt(d, (W // 2, 150), CAB.upper(), FA['pp'], _ID_TEMA['sub_hl'], cont=3)
     if c['tipo'] == 'video':
         vf = _vid_frame(c['video'], a)
         fr.paste(vf, ((W - vf.width) // 2, 340))
-        d.rectangle(((W - vf.width) // 2, 340, (W + vf.width) // 2, 340 + vf.height), outline=cor(c.get('cor', 'amarelo')), width=8)
+        d.rectangle(((W - vf.width) // 2, 340, (W + vf.width) // 2, 340 + vf.height), outline=_ID_TEMA['borda'] if PL.get('identidade') else cor(c.get('cor', 'amarelo')), width=8)
         if c.get('texto'): txt(d, (W // 2, 260), c['texto'].upper(), FI['m'] if 'FI' in globals() else FT['m'], cor('amarelo'), cont=6)
         if c.get('rotulo'): d.rounded_rectangle((120, 340 + vf.height + 20, W - 120, 340 + vf.height + 96), 18, fill=cor('vermelho')); txt(d, (W // 2, 340 + vf.height + 58), c['rotulo'].upper(), FA['m'], cont=0)
         if c.get('postit'):

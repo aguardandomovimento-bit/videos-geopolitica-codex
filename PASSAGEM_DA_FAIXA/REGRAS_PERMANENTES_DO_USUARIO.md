@@ -2,6 +2,7 @@
 Feedback novo: acrescentar AQUI (1 linha) e, se for regra de video, em CHECKLIST_PRODUCAO.md.
 
 ## CONDUTA
+- **HOOK ANTI-DESISTÊNCIA (11/12)**: PROIBIDO desistir de qualquer tarefa ou empurrar cliques ao usuário. Só parar/desistir por ordem direta do usuário; se um caminho falhar, tentar outro caminho técnico até concluir.
 - Respostas curtas. NUNCA fotos/prints ao usuario (nem Read de imagem do celular). Falou durante o trabalho = pausar e responder. Pesquisar na maquina inumeras vezes ANTES de perguntar; nunca chutar.
 - Nada de postar/Drive/ligar celular sem ordem expressa. Video so some por para_lixo.py/gari.py; banco\ e banco_novo\ so com aprovacao dele.
 - Palavras mestras: STOP (stop.py), GARI (gari.py), VAPO (vapo.py <links>). BRECHA/BAQUE/VISAO/MANCADA = dormentes (so voltam com o script de postagem).

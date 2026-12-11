@@ -14,8 +14,8 @@
 - **Regra absoluta:** **nunca** trabalhar com apenas 1 celular; manter `cel1` e `cel2` (e futuro `cel3`) rodando em paralelo. Todo trabalho nos celulares roda com **tela desligada** via SSH.
 
 ## 2. Scripts e Modelos Ativos
-- **Modelos principais:**
-  - `JANELA` (`extrair\_trabalho\cel_piloto\cel_janela_v2.py` + `ferramentas\janela_contas.json`) — contas dark padrão.
+- **Modelo PADRÃO prioritário:** **`JANELA` (`extrair\_trabalho\cel_piloto\cel_janela_v2.py` + `ferramentas\janela_contas.json`)** — padrão original aprovado nas contas dark/normais (sempre priorizar ele para manter o estilo principal).
+- **Variações de diferenciação (sem pegada digital):**
   - `DOC` (`ferramentas\documentario.py`) — estilo documentário dinâmico (título, vídeo, barras com 10–12 itens, dupla, cartão, número, segue).
   - `LT` (`ferramentas\linha_tempo.py`) — estilo linha do tempo (capa, data, item, carimbo, número, foto, vídeo, outro, enquete).
 - **Download de pool inédito:** `extrair\_trabalho\lote_11_12\dl_fresh.py` (`25` clipes YouTube de `6s` [`*10-16`] + `36` fotos Pixabay + `12` B-rolls).

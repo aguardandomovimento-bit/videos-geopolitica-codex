@@ -48,3 +48,9 @@ Montados em `documentario.py` nos Termux `cel1` (1 e 3) e `cel2` (2), com Whispe
 | `ADAM_CURTO_3_LIBERDADE_DOC.mp4` | 27,52 s | 1080×1920/30 | `8951965345E4CF7745843E6D0DFF6CE06020CF705BF0157F1A447B6C2CDCBEAB` |
 
 QC local: MP4 H.264/AAC, decode completo sem erro, áudio presente, sem intervalo preto ≥0,2 s; seta e post-it detectados nos quadros amostrados, com mudanças visuais entre cenas. Sem postagem. Arquivos locais e planos em `extrair\_trabalho\adam_lote_11_12\`.
+
+## Estado do código — identidades e roteiros (12/12)
+
+- O `master` no commit `282dce5338266008e3c0db4d634e49d69dc76db8` já contém 12 identidades visuais em `ferramentas/identidades_visuais.py`, aplicadas a `documentario.py` e `linha_tempo.py`, e seis roteiros em `CODEX/ROTEIROS_6_POLEMICOS_11-12.md`.
+- A branch/commit local informada como `codex/identidades-doc-lt-roteiros` / `b25b40b` não foi encontrada neste checkout nem no remoto. A branch remota deste PR parte do `master` atual e documenta a situação para evitar reaplicar mudanças já integradas.
+- **Pendente para Antigravity:** confirmar se o commit `b25b40b` contém diferenças além do que já entrou no `master`; se contiver, publicar o SHA completo ou disponibilizar o checkout para comparação.

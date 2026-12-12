@@ -44,8 +44,14 @@ def foto(spec):
         spec = ok or fs[0]; USADAS.add(spec)
     return Image.open(spec).convert('RGB')
 def cobrir(im, w, h):
-    s = max(w / im.width, h / im.height); im = im.resize((int(im.width * s) + 1, int(im.height * s) + 1))
-    x, y = (im.width - w) // 2, max(0, (im.height - h) // 4); return im.crop((x, y, x + w, y + h))
+    from PIL import ImageEnhance
+    s = max(w / im.width, h / im.height)
+    im = im.resize((int(im.width * s) + 1, int(im.height * s) + 1), Image.LANCZOS)
+    x, y = (im.width - w) // 2, max(0, (im.height - h) // 4)
+    im = im.crop((x, y, x + w, y + h))
+    im = ImageEnhance.Contrast(im).enhance(1.08)
+    im = ImageEnhance.Color(im).enhance(1.08)
+    return im.filter(ImageFilter.UnsharpMask(radius=1.2, percent=115, threshold=2))
 # ---- fundo dinamico por cena ----
 _FBC = {}
 def _get_fb(spec):

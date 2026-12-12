@@ -41,3 +41,6 @@
 - **Proporcao obrigatoria de tela**: **70% do video mostrando o personagem principal (exaltado)** e **30% mostrando o antagonista** (nao deixar o antagonista dominar nem dividir 50/50 sem foco).
 - **Celular fisico do usuario (fora do controle direto)**: abastecer diariamente com **4 videos longos** (TikTok + Facebook) e **4 videos curtos ~30s** (Facebook + YouTube) — total **8 videos/dia** enviados para ele.
 - **PC Navegador**: Facebook (perfil + pagina secundaria), TikTok e YouTube agora rodam no navegador do PC sob nosso controle.
+
+## Modelo Oficial de Curtinho Aprovado (11/12 noite)
+- **MODELO CURTINHO APROVADO**: `ADAM_V2_3_LULA_LT.mp4` (`linha_tempo.py`, 37.3s, B-rolls frescos + `filtra_takes.py`, 14 cenas, post-its nos cantos inferiores, animacoes cheias, seta `->` nos 10s finais, trilha CapCut 15%). Usar como base para os proximos curtinhos, aplicando o upgrade tecnico visual (upscale LANCZOS, nitidez e contraste nos takes/cards).

@@ -1,0 +1,42 @@
+{
+  "total_folders": 9,
+  "total_placemarks": 6539,
+  "folders": [
+    {
+      "nome": "ÁREAS DOMINADAS PELO COMANDO VERMELHO",
+      "itens": 3607
+    },
+    {
+      "nome": "ÁREAS DOMINADAS PELO AMIGOS DOS AMIGOS (ADA)",
+      "itens": 182
+    },
+    {
+      "nome": "ÁREAS DOMINADAS PELO TERCEIRO COMANDO PURO (TCP)",
+      "itens": 1222
+    },
+    {
+      "nome": "LIGA DA JUSTIÇA CL220",
+      "itens": 262
+    },
+    {
+      "nome": "ÁREAS DOMINADAS PELA MILÍCIA",
+      "itens": 542
+    },
+    {
+      "nome": "NEUTRAS",
+      "itens": 82
+    },
+    {
+      "nome": "MILÍCIA DE NOVA IGUAÇU ",
+      "itens": 80
+    },
+    {
+      "nome": "Tropas e Divisas e Áreas Ocupadas.",
+      "itens": 474
+    },
+    {
+      "nome": "Áreas em Guerras.",
+      "itens": 88
+    }
+  ]
+}

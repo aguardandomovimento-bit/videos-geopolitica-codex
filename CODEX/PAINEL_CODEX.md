@@ -51,6 +51,6 @@ QC local: MP4 H.264/AAC, decode completo sem erro, áudio presente, sem interval
 
 ## Estado do código — identidades e roteiros (12/12)
 
-- O `master` no commit `282dce5338266008e3c0db4d634e49d69dc76db8` já contém 12 identidades visuais em `ferramentas/identidades_visuais.py`, aplicadas a `documentario.py` e `linha_tempo.py`, e seis roteiros em `CODEX/ROTEIROS_6_POLEMICOS_11-12.md`.
+- O `master` em `504aaba6d6791172b37159ecc9a18db43c231c11` (descendente de `282dce5338266008e3c0db4d634e49d69dc76db8`) já contém 12 identidades visuais em `ferramentas/identidades_visuais.py`, aplicadas a `documentario.py` e `linha_tempo.py`, e seis roteiros em `CODEX/ROTEIROS_6_POLEMICOS_11-12.md`.
 - A branch/commit local informada como `codex/identidades-doc-lt-roteiros` / `b25b40b` não foi encontrada neste checkout nem no remoto. A branch remota deste PR parte do `master` atual e documenta a situação para evitar reaplicar mudanças já integradas.
 - **Pendente para Antigravity:** confirmar se o commit `b25b40b` contém diferenças além do que já entrou no `master`; se contiver, publicar o SHA completo ou disponibilizar o checkout para comparação.
